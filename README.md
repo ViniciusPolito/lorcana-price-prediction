@@ -8,10 +8,7 @@
 
 <img src="docs/img/sets.jpg" alt="Booster boxes of the 15 Disney Lorcana sets, from The First Chapter to Into the Inkdark" width="800">
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![SVG](https://img.shields.io/badge/charts-SVG-FFB13B)
+<p><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/charts-SVG-FFB13B" alt="SVG"></p>
 
 </div>
 
