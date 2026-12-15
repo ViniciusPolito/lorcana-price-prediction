@@ -20,7 +20,7 @@ Which trading card products gain value, and when is it worth buying to resell?
 
 Disney Lorcana is a trading card game launched in 2023, with fifteen sets released so far. Many players buy sealed boxes believing they will be worth more one day, yet some sets climb while others sit below their purchase price for years, so picking by gut feeling often leaves the buyer with idle stock.
 
-<p align="center"><img src="docs/img/sets.webp" alt="Booster boxes of the 15 Disney Lorcana sets, from The First Chapter to Into the Inkdark" width="760"></p>
+<p align="center"><img src="docs/img/sets.webp" alt="Booster boxes of the 15 Disney Lorcana sets, from The First Chapter to Into the Inkdark" width="600"></p>
 
 ## The goal
 
