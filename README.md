@@ -8,8 +8,6 @@
 
 <img src="docs/img/sets.jpg" alt="Booster boxes of the 15 Disney Lorcana sets, from The First Chapter to Into the Inkdark" width="800">
 
-<p><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/charts-SVG-FFB13B" alt="SVG"></p>
-
 </div>
 
 ## The backdrop
@@ -51,5 +49,7 @@ The practical takeaway is that the sealed box is the most promising product to r
 ## Explore it
 
 Clone the repository and open `index.html` in a browser, since the pages run locally with no server and no dependencies. The pages themselves are in Portuguese. The [technical documentation](docs/README.md) covers the architecture, the data schema, the method decisions and how to rebuild everything from scratch.
+
+<p align="center"><img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python"> <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas"> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript"> <img src="https://img.shields.io/badge/charts-SVG-FFB13B" alt="SVG"></p>
 
 <sub>The pixel mouse is drawn after the 1928 public domain cartoon. Box images come from TCGplayer listings and belong to their respective owners. This is an independent study with no affiliation to Disney or Ravensburger.</sub>
