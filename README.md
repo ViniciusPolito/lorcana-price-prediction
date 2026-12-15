@@ -1,51 +1,56 @@
+<div align="center">
+
+<img src="docs/img/duelo.gif" alt="Dois personagens em pixel art jogando cartas numa mesa, à noite" width="576">
+
 # Lorcana, preço e revenda
 
-**Vale a pena comprar produtos de um jogo de cartas colecionáveis para revender com margem?** Este projeto responde essa pergunta com dados. Analisei quase três anos de preços de mercado de Disney Lorcana, o jogo de cartas da Disney, para descobrir quais produtos valorizam, quais perdem valor e qual evento do jogo antecipa essas mudanças.
+**Quais produtos de um jogo de cartas valorizam, e quando vale comprar para revender?**
 
-## O problema de negócio
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
+![SVG](https://img.shields.io/badge/gráficos-SVG-FFB13B)
 
-O mercado secundário de jogos de cartas é grande e ativo, e muita gente compra caixas lacradas apostando que elas vão valer mais no futuro. Essa aposta, porém, costuma ser feita por intuição. Algumas coleções realmente sobem, enquanto outras passam anos abaixo do preço pago, e quem compra errado fica com estoque parado.
+</div>
 
-A pergunta que guiou o projeto foi, portanto, bem objetiva. Existe um padrão que permita escolher, antes da compra, os produtos com mais chance de render margem na revenda?
+## O cenário
 
-## Como fiz
+Disney Lorcana é um jogo de cartas colecionáveis lançado em 2023, e boa parte dos jogadores compra caixas lacradas acreditando que elas vão valer mais no futuro. Algumas coleções de fato sobem, mas outras passam anos abaixo do preço pago, e quem escolhe pela intuição acaba com estoque parado.
 
-Construí um pipeline de dados completo, da coleta até a visualização. Primeiro reuni 135 mil registros de preço de mais de 4 mil produtos a partir do histórico público do TCGplayer, o maior marketplace de cartas dos Estados Unidos. Em seguida organizei esses dados em quatro níveis (booster box, pacote avulso, carta avulsa e produtos PvE) e cruzei os preços com os eventos do jogo, como lançamentos, reimpressões, mudanças de raridade e rotações de formato.
+## O desafio
 
-Uma decisão de método fez diferença no resultado. Em vez de comparar o preço de hoje com o preço sugerido de fábrica, que quase nunca é praticado, comparei com o preço real de mercado no mês de lançamento. Essa troca mostra o retorno de quem de fato comprou na época, e não o de um cenário teórico.
+Eu queria trocar essa intuição por evidência. A meta era descobrir, com dados reais de mercado, se comprar booster boxes ou cartas avulsas para revender rende margem e qual sinal indica a hora certa de comprar.
 
-Por fim, transformei a análise em páginas interativas. Nelas é possível filtrar coleções e raridades, passar o mouse para ver o preço de cada mês e arrastar entre duas datas para calcular o ganho ou a perda.
+## O caminho
 
-## O que descobri
+Montei um pipeline em Python que coleta o histórico de preços do TCGplayer, o maior marketplace de cartas dos Estados Unidos, e organiza 135 mil registros de mais de 4 mil produtos por mês, de março de 2024 a dezembro de 2026. Depois cruzei esses preços com os eventos do jogo, como lançamentos, reimpressões e rotações do formato competitivo.
 
-**Booster boxes lacrados valorizam, e a rotação do formato competitivo é o gatilho mais visível.** Quando as coleções mais antigas deixaram de valer para torneios, em julho de 2026, os boxes de todos os grupos subiram de uma vez e não voltaram ao patamar anterior.
+Uma escolha de método mudou a leitura. Em vez de comparar com o preço sugerido de fábrica, que o mercado quase nunca pratica, comparei cada produto com o próprio preço no mês de lançamento, o que mostra o retorno real de quem comprou na época.
 
-**Coleções que continuam no formato competitivo sobem mais.** Em dezembro de 2026, o box típico das coleções ainda válidas para torneio valia 1,78 vez o preço de lançamento, contra cerca de 1,25 vez nas coleções que já saíram do formato. Como essas coleções ainda terão anos de uso no jogo, elas atraem jogadores e colecionadores ao mesmo tempo.
+Por fim, transformei tudo em páginas interativas, nas quais é possível filtrar por coleção e raridade e arrastar o mouse entre duas datas para calcular o ganho ou a perda.
 
-**Cartas avulsas, ao contrário, perdem valor com o tempo.** A carta típica valia 0,75 vez o preço de lançamento no fim do período, e 68% estavam abaixo do valor inicial. As raridades altas sofrem mais, como as Lendárias, que fecharam em 0,39 vez.
+<p align="center"><img src="docs/img/cartas.png" alt="Gráfico de cartas com seleção arrastada mostrando alta de 51% entre set/25 e nov/26" width="800"><br><sub>Arrastar entre dois meses calcula a variação. Aqui, as cartas Enchanted e Iconic subiram 51% entre set/25 e nov/26.</sub></p>
 
-**A recomendação prática é clara.** O box lacrado é o produto mais promissor para revenda, enquanto a carta avulsa funciona melhor como compra de oportunidade, depois que o preço já caiu.
+## O que os números mostraram
 
-## Os limites, ditos com honestidade
+**A rotação do formato competitivo foi o gatilho mais visível.** Quando as coleções antigas deixaram de valer para torneios, em julho de 2026, os boxes de todos os grupos subiram de uma vez e se mantiveram acima do preço de lançamento.
 
-O conjunto de dados ainda é pequeno. São 34 meses de histórico e só duas rotações de formato, e a primeira delas não mostrou a mesma alta da segunda. Por isso trato a relação entre rotação e valorização como uma tendência forte, que precisa de mais ciclos para virar regra. Além disso, os preços são do mercado americano e ainda não descontam taxas de plataforma e frete.
+<p align="center"><img src="docs/img/rotacao.png" alt="Mediana dos boxes dividida pelo preço de lançamento, por grupo de rotação" width="800"></p>
 
-## O que este projeto mostra sobre como trabalho
+**Quem segue no formato valoriza mais.** Em dezembro de 2026, o box típico das coleções ainda válidas para torneio valia 1,78 vez o preço de lançamento, contra cerca de 1,25 vez nas que já saíram, porque continuam atraindo jogadores e colecionadores ao mesmo tempo.
 
-**Começo pela pergunta de negócio.** O projeto não nasceu de uma base de dados interessante, mas de uma decisão de compra que precisava de evidência.
+**Carta avulsa tende a perder valor.** A carta típica fechou o período em 0,75 vez o preço de lançamento, e 68% delas ficaram abaixo do valor inicial.
 
-**Construo o caminho inteiro.** A coleta é automática e incremental, respeita os limites do servidor de origem e retoma de onde parou. O tratamento tem verificações que falham se os dados vierem errados.
+<p align="center"><img src="docs/img/sets.png" alt="Pequenos gráficos do preço do box de cada coleção" width="800"></p>
 
-**Questiono a métrica antes de confiar nela.** A troca do preço sugerido pelo preço real de lançamento mudou a leitura dos resultados, e foi uma escolha deliberada.
+A conclusão prática é que o box lacrado é o produto mais promissor para revenda, enquanto a carta avulsa funciona melhor como compra de oportunidade, depois da queda. Ainda assim, o histórico tem só 34 meses e duas rotações, e a primeira delas não repetiu a alta da segunda, então trato esse padrão como uma tendência forte que precisa de mais ciclos para virar regra.
 
-**Comunico para quem decide.** Os achados viram gráficos interativos que qualquer pessoa consegue explorar, e as conclusões vêm acompanhadas dos seus limites.
+<details>
+<summary><b>Ver o mapa de calor de todos os boxes</b></summary>
+<br>
+<img src="docs/img/boxes.png" alt="Mapa de calor do preço de cada booster box ao longo dos meses" width="800">
+</details>
 
-**Cuido dos dados.** Tudo roda localmente, sem servidores de terceiros e sem expor a pesquisa.
+## Para explorar
 
-## Tecnologias
-
-Python e pandas para coleta e tratamento, HTML, CSS e JavaScript puros com gráficos SVG feitos à mão para a visualização, e paletas de cores validadas para pessoas com daltonismo. O projeto não depende de nenhuma biblioteca de front-end.
-
-## Para ir mais fundo
-
-A [documentação técnica](docs/README.md) descreve a arquitetura, o esquema dos dados, cada decisão de método e como reproduzir a análise do zero. Para ver as páginas, basta clonar o repositório e abrir o `index.html` no navegador.
+Basta clonar o repositório e abrir o `index.html` no navegador, já que as páginas rodam localmente, sem servidor e sem dependências. A [documentação técnica](docs/README.md) detalha a arquitetura, o esquema dos dados, as decisões de método e como atualizar tudo do zero.
