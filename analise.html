@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lorcana: raridade, rotação e preço</title>
+<style>
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.nav a{font:14px system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;color:var(--ink);border:1px solid var(--ring,var(--line));background:var(--bg);border-radius:99px;padding:5px 14px}
+.nav a[aria-current]{background:var(--ink);color:var(--bg)}
+:root{color-scheme:light dark;
+ --bg:light-dark(#ffffff,#191919);--plane:light-dark(#f9f9f9,#0b0b0b);--ink:light-dark(#191919,#efefef);--ink2:light-dark(#666666,#9c9c9c);
+ --grid:light-dark(#e7e7e7,#303030);--axis:light-dark(#c2c2c2,#474747);--ring:light-dark(rgba(11,11,11,.1),rgba(255,255,255,.1));
+ --g1:light-dark(#257de0,#338ced);--g2:light-dark(#f47230,#e76624);--g3:light-dark(#00b894,#00a888);
+ --up:light-dark(#006c10,#53c556);--down:light-dark(#c42b2c,#eb6263);--r1:light-dark(#6a4ce2,#9887ef);--r2:light-dark(#f2a600,#d28e05);--r3:light-dark(#ee7fac,#e24d8b)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--plane);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:28px max(4vw,16px) 48px}
+a{color:inherit}
+.back{font-size:14px;color:var(--ink2);text-decoration:none}
+h1{font-size:clamp(26px,3.4vw,36px);line-height:1.15;margin:10px 0 6px;letter-spacing:-.01em}
+h2{font-size:19px;margin:0 0 2px}
+.sub{color:var(--ink2);margin:0 0 14px;max-width:80ch}
+.card{background:var(--bg);border:1px solid var(--ring);border-radius:12px;padding:20px 22px;margin-top:18px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink2);margin:6px 0 4px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.fig{position:relative;height:340px}
+.fig svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+svg text{font:12px system-ui,-apple-system,"Segoe UI",sans-serif;fill:var(--ink2)}
+svg .lab{fill:var(--ink);font-weight:600}
+.tip{position:absolute;pointer-events:none;background:var(--bg);border:1px solid var(--ring);border-radius:8px;padding:8px 10px;font-size:13px;box-shadow:0 4px 16px rgba(0,0,0,.12);white-space:nowrap;display:none;z-index:2}
+.tip b{display:block;margin-bottom:2px}
+.tip span{display:flex;gap:8px;align-items:center;justify-content:space-between}
+.tip i{width:10px;height:10px;border-radius:2px;background:var(--c);display:inline-block}
+.two{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px}
+.rows{display:grid;gap:4px;margin-top:8px}
+.row{display:grid;grid-template-columns:11.5em minmax(0,1fr) 6.5em;gap:10px;align-items:center;font-size:13px;min-height:24px}
+.row .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.row .n em{font-style:normal;color:var(--ink2);display:inline-block;width:1.7em;font-variant-numeric:tabular-nums}
+.bar{display:flex;gap:2px;height:16px}
+.bar span{height:100%;background:var(--c);border-radius:2px}
+.bar span:last-child{border-radius:2px 4px 4px 2px}
+.row .v{color:var(--ink2);font-variant-numeric:tabular-nums;white-space:nowrap}
+.sep{grid-column:1/-1;border-top:1px dashed var(--axis);margin:4px 0;position:relative}
+.sep b{position:absolute;right:0;top:-9px;background:var(--bg);padding-left:6px;font-size:12px;font-weight:600;color:var(--ink2)}
+.notes p{margin:0 0 10px}
+.notes b{font-weight:600}
+.sm{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px;margin-top:10px}
+.pan h3{font-size:13px;font-weight:600;margin:0;display:flex;justify-content:space-between;gap:8px}
+.pan h3 em{font-style:normal;color:var(--ink2);font-weight:400;margin-right:4px}
+.pan h3 .x{font-variant-numeric:tabular-nums}
+.pan .fig{height:110px;touch-action:pan-y;user-select:none}
+.clear{font:inherit;font-size:13px;border:1px solid var(--ring);background:var(--bg);color:var(--ink);border-radius:99px;padding:4px 12px;cursor:pointer}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th{text-align:left;color:var(--ink2);font-weight:600;border-bottom:1px solid var(--axis);padding:6px 8px}
+td{border-bottom:1px solid var(--grid);padding:6px 8px;vertical-align:top}
+td:first-child{white-space:nowrap;font-variant-numeric:tabular-nums}
+.tag{font-size:12px;border-radius:99px;padding:1px 8px;border:1px solid var(--ring);white-space:nowrap}
+.scroll{overflow-x:auto}
+.src{font-size:13px;color:var(--ink2)}
+.src li{margin:2px 0}
+@media(max-width:820px){.two{grid-template-columns:minmax(0,1fr)}.row{grid-template-columns:8.5em minmax(0,1fr) 5.5em}}
+</style>
+</head>
+<body>
+<div class="wrap">
+    <nav class="nav"><a href="index.html">Início</a><a href="mapa-dados.html">Booster boxes</a><a href="analise.html" aria-current="page">Por set</a><a href="cartas.html">Cartas</a></nav>
+ <h1>Em jul/26, os boxes dos sets com Epic e Iconic se descolaram do resto</h1>
+ <p class="sub">Preço de mercado do Booster Box comum no TCGplayer, de mar/2024 a dez/2026, dividido pelo preço do primeiro mês depois do lançamento (o que se pagava no mercado logo após o set sair). Para os sets 1 a 3, a base é mar/24, o primeiro mês do histórico. Esta página reúne as variáveis que vamos testar nas correlações: composição de raridade, rotação do formato Core, reimpressões e público dos torneios.</p>
+
+ <section class="card">
+  <h2>Box ÷ preço de lançamento, mediana por grupo de rotação</h2>
+  <p class="sub">Até jun/26, os boxes ficaram perto do preço de lançamento, com os sets 5 a 8 um pouco abaixo. Em jul/26 todos sobem, mas os sets 9 a 14 vão para cerca de 1,8× e ficam lá. A rotação 1 não derrubou os sets 1 a 4, e na rotação 2 os sets 5 a 8 subiram de 0,84× para 1,18×.</p>
+  <div class="legend"><span style="--c:var(--g1)"><i></i>Sets 1 a 4 (saíram do Core em set/25)</span><span style="--c:var(--g2)"><i></i>Sets 5 a 8 (saíram em jul/26)</span><span style="--c:var(--g3)"><i></i>Sets 9 a 14 (no Core hoje)</span></div>
+  <div class="fig" id="f1"><svg></svg><div class="tip"></div></div>
+ </section>
+
+ <section class="card two">
+  <div>
+   <h2>Cartas especiais por set</h2>
+   <p class="sub">A base (comum a lendária) fica perto de 204 cartas em todos os sets. O que muda são as raridades de colecionador.</p>
+   <div class="legend"><span style="--c:var(--r1)"><i></i>Enchanted</span><span style="--c:var(--r2)"><i></i>Epic</span><span style="--c:var(--r3)"><i></i>Iconic</span></div>
+   <div class="rows" id="rar"></div>
+  </div>
+  <div class="notes">
+   <h2>O que isso muda</h2>
+   <p class="sub" style="margin-bottom:12px">Duas mudanças de estrutura, as duas visíveis nos preços.</p>
+   <p><b>Set 3 (Into the Inklands):</b> as Enchanted passam de 12 para 18 por set. Os boxes dos sets 3 a 8 ficaram entre 0,5× e 0,9× do preço oficial na maior parte do tempo.</p>
+   <p><b>Set 9 (Fabled):</b> entram 18 Epic e 2 Iconic por set. As Iconic valem em mediana $1.546 cada. Em dez/26, 5 dos 6 sets com Iconic estão acima do preço oficial. A exceção é Hyperia City, lançado em out/26.</p>
+   <p><b>Chance de abrir:</b> a Ravensburger não publica. Estimativas da comunidade: Enchanted a cada 70 a 100 pacotes, Epic a cada 10 a 16 e Iconic a cada 1.500 a 1.600, ou seja, menos de 1 por case de 4 boxes. Nenhuma fonte mostra mudança dessas chances entre sets.</p>
+   <p><b>Reimpressões:</b> a única confirmada foi a de The First Chapter e Rise of the Floodborn, entre nov/23 e jan/24, antes do início do nosso histórico. Não achei anúncio de reimpressão dos sets 3 a 14.</p>
+  </div>
+ </section>
+
+ <section class="card">
+  <h2>Cada set, mesma escala</h2>
+  <p class="sub">Box ÷ preço de lançamento, em escala logarítmica de 0,4× a 8×. A linha cinza é o preço de lançamento (1×), o começo pontilhado da curva é a pré-venda e a linha vertical tracejada marca quando o set saiu do Core. Passe o mouse num gráfico para ver o preço do mês. Clique e arraste entre dois meses para ver o ganho ou a perda no período; um clique simples ou Esc limpa.</p>
+  <div class="sm" id="sm"></div>
+ </section>
+
+ <section class="card">
+  <h2>Público dos Disney Lorcana Challenge</h2>
+  <p class="sub">Os eventos ficam perto de 2.000 jogadores desde 2024, então não dá para ver crescimento por aqui. O recorde de Ghent (4.054) teve dois dias de evento. Os números dependem também do limite de vagas de cada local.</p>
+  <div class="fig" id="f3" style="height:230px"><svg></svg></div>
+ </section>
+
+ <section class="card">
+  <h2>Linha do tempo de eventos</h2>
+  <p class="sub">Esta tabela está em dados/eventos.csv para entrar nas correlações.</p>
+  <div class="scroll"><table><thead><tr><th>Mês</th><th>Tipo</th><th>Evento</th><th>Sets</th></tr></thead><tbody id="ev"></tbody></table></div>
+ </section>
+
+ <section class="card src">
+  <h2 style="font-size:15px;color:var(--ink)">Fontes</h2>
+  <ul>
+   <li>Preços e raridades: catálogo e arquivo histórico do TCGplayer, via tcgcsv.com.</li>
+   <li>Rotação: lorcana.gg/rotation, inksighttcg.com (rotação 2026), notas oficiais do Fabled em disneylorcana.com.</li>
+   <li>Reimpressão 2023: comicbook.com, starcitygames.com, icv2.com.</li>
+   <li>Chances de abertura: nerdsnack.com, lorcanacollectors.com, tcgtalk.com (amostras da comunidade).</li>
+   <li>Público: lorcana.fandom.com (2024-25), lorcanaplayer.com (Ghent, Richmond, Indianapolis), disneylorcana.com (Milwaukee), tcgplayer.com (London, Bangkok).</li>
+  </ul>
+ </section>
+</div>
+<script src="dados/analise.js"></script>
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const M=DATA.meses, N=M.length;
+const MES=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+const nm=s=>MES[+s.slice(5,7)-1]+'/'+s.slice(2,4);
+const idx=s=>(+s.slice(0,4)-+M[0].slice(0,4))*12+(+s.slice(5,7)-+M[0].slice(5,7));
+const fx=v=>v.toFixed(2).replace('.',',')+'×';
+const G=[["Sets 1 a 4","var(--g1)"],["Sets 5 a 8","var(--g2)"],["Sets 9 a 14","var(--g3)"]];
+const grp=s=>s<=4?0:s<=8?1:2;
+const ROT={0:'2025-09',1:'2026-07'};
+const path=(vals,X,Y)=>{let d='',on=false;vals.forEach((v,i)=>{if(v==null){on=false;return}d+=(on?'L':'M')+X(i).toFixed(1)+','+Y(v).toFixed(1);on=true});return d};
+const watch=(el,fn)=>{const ro=new ResizeObserver(()=>{if(el.clientWidth>0)fn(el.clientWidth,el.clientHeight)});ro.observe(el)};
+const xTicks=(X,y0,W)=>M.map((m,i)=>(m.endsWith('-01')||i===0)&&(W>520||m.endsWith('-01'))?`<text x="${X(i)}" y="${y0+18}" text-anchor="middle">${m.endsWith('-01')?m.slice(0,4):nm(m)}</text><line x1="${X(i)}" x2="${X(i)}" y1="${y0}" y2="${y0+4}" stroke="var(--axis)"/>`:'').join('');
+
+// 1. linhas por grupo
+{
+ const el=document.getElementById('f1'),svg=el.querySelector('svg'),tip=el.querySelector('.tip');
+ const all=Object.values(DATA.grupos).flat().filter(v=>v!=null),ymax=Math.max(...all)*1.06,ymin=Math.min(0.4,Math.min(...all)*0.95);
+ watch(el,(W,H)=>{
+  const m={l:40,r:W<560?14:118,t:30,b:28},X=i=>m.l+i/(N-1)*(W-m.l-m.r),Y=v=>H-m.b-(v-ymin)/(ymax-ymin)*(H-m.t-m.b);
+  let s='';
+  for(let v=0.5;v<=ymax;v+=0.25){s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===1?'var(--axis)':'var(--grid)'}" stroke-width="${v===1?1.5:1}"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end">${fx(v).replace(',00','')}</text>`}
+  s+=`<text x="${W-m.r-6}" y="${Y(1)+16}" text-anchor="end">preço de lançamento</text>`;
+  const ev=[['2025-08','Fabled: Epic e Iconic','end',12],['2025-09','Rotação 1','start',12],['2026-07','Rotação 2','end',24]];
+  ev.forEach(([d,t,a,yy])=>{const x=X(idx(d));s+=`<line x1="${x}" x2="${x}" y1="${m.t-4}" y2="${H-m.b}" stroke="var(--ink2)" stroke-dasharray="3 3"/><text x="${x+(a==='start'?5:-5)}" y="${yy}" text-anchor="${a}" class="lab">${t}</text>`});
+  s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${H-m.b}" y2="${H-m.b}" stroke="var(--axis)"/>`+xTicks(X,H-m.b,W);
+  G.forEach(([g,c])=>s+=`<path d="${path(DATA.grupos[g],X,Y)}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`);
+  if(W>=560){const ends=G.map(([g,c])=>({g,c,v:DATA.grupos[g][N-1],y:Y(DATA.grupos[g][N-1])})).sort((a,b)=>a.y-b.y);for(let i=1;i<ends.length;i++)if(ends[i].y-ends[i-1].y<36)ends[i].y=ends[i-1].y+36;
+   ends.forEach(e=>{s+=`<circle cx="${X(N-1)}" cy="${Y(e.v)}" r="4" fill="${e.c}" stroke="var(--bg)" stroke-width="2"/><text x="${X(N-1)+10}" y="${e.y-2}" class="lab">${e.g}</text><text x="${X(N-1)+10}" y="${e.y+13}">${fx(e.v)}</text>`})}
+  s+=`<line class="ch" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink2)" visibility="hidden"/><g class="dots"></g><rect x="${m.l}" y="0" width="${W-m.l-m.r}" height="${H}" fill="transparent"/>`;
+  svg.innerHTML=s;
+  const ch=svg.querySelector('.ch'),dots=svg.querySelector('.dots');
+  svg.querySelector('rect').onpointermove=e=>{const r=svg.getBoundingClientRect(),i=Math.max(0,Math.min(N-1,Math.round((e.clientX-r.left-m.l)/(W-m.l-m.r)*(N-1)))),x=X(i);
+   ch.setAttribute('x1',x);ch.setAttribute('x2',x);ch.setAttribute('visibility','visible');
+   dots.innerHTML=G.map(([g,c])=>DATA.grupos[g][i]==null?'':`<circle cx="${x}" cy="${Y(DATA.grupos[g][i])}" r="5" fill="${c}" stroke="var(--bg)" stroke-width="2"/>`).join('');
+   tip.innerHTML=`<b>${nm(M[i])}</b>`+G.map(([g,c])=>`<span><span><i style="--c:${c}"></i> ${g}</span>${DATA.grupos[g][i]==null?'–':fx(DATA.grupos[g][i])}</span>`).join('');
+   tip.style.display='block';tip.style.left=Math.min(x+12,W-tip.offsetWidth)+'px';tip.style.top='8px'};
+  svg.querySelector('rect').onpointerleave=()=>{tip.style.display='none';ch.setAttribute('visibility','hidden');dots.innerHTML=''};
+ });
+}
+
+// 2. raridades especiais
+{
+ const R=DATA.raridade,mx=Math.max(...R.map(r=>r.Enchanted+r.Epic+r.Iconic));
+ document.getElementById('rar').innerHTML=R.map(r=>{const t=r.Enchanted+r.Epic+r.Iconic;
+  const seg=(k,c)=>r[k]?`<span style="--c:${c};width:${r[k]/mx*100}%" title="${k}: ${r[k]}"></span>`:'';
+  return (r.set===3?'<div class="sep"><b>Enchanted: 12 → 18</b></div>':'')+(r.set===9?'<div class="sep"><b>Entram Epic e Iconic</b></div>':'')+
+  `<div class="row"><span class="n" title="${esc(DATA.sets[r.set])}"><em>${r.set}</em>${esc(DATA.sets[r.set])}</span><div class="bar">${seg('Enchanted','var(--r1)')}${seg('Epic','var(--r2)')}${seg('Iconic','var(--r3)')}</div><span class="v">${r.Epic?`${r.Enchanted} + ${r.Epic} + ${r.Iconic} = ${t}`:t}</span></div>`}).join('');
+}
+
+// 3. pequenos múltiplos por set: box ÷ preço de lançamento
+// cada gráfico é independente: mouse mostra o mês; clicar e arrastar mede a variação entre dois meses
+{
+ const sm=document.getElementById('sm'),ids=Object.keys(DATA.box).map(Number).sort((a,b)=>a-b),lo=Math.log(0.4),hi=Math.log(8);
+ const usd=v=>'$'+Math.round(v).toLocaleString('pt-BR');
+ const L=s=>DATA.boxL[s],B=s=>DATA.base[s],U=s=>DATA.boxUsd[s];
+ const lastI=s=>{const v=DATA.box[s];for(let i=N-1;i>=0;i--)if(v[i]!=null)return i;return -1};
+ const firstI=s=>DATA.box[s].findIndex(v=>v!=null);
+ const vazio=(s,i)=>i<firstI(s)?'não lançado':'sem preço';
+ const muted=t=>`<span style="color:var(--ink2);font-weight:400">${t}</span>`;
+ const val=(s,i)=>{const p=U(s)[i];if(p==null)return muted(vazio(s,i));
+  return !B(s)||i<B(s).i?`${usd(p)} ${muted('pré-venda')}`:`${usd(p)} · ${fx(L(s)[i])}`};
+ const pct=(s,a,b)=>{const pa=U(s)[a],pb=U(s)[b];return pa==null||pb==null?null:(pb/pa-1)*100};
+ const pfmt=v=>(v>0?'+':v<0?'−':'')+Math.abs(v).toLocaleString('pt-BR',{maximumFractionDigits:v>-10&&v<10?1:0})+'%';
+ const pcol=v=>v>0?'var(--up)':v<0?'var(--down)':'var(--ink)';
+ sm.innerHTML=ids.map(s=>`<div class="pan"><h3><span><em>${s}</em>${esc(DATA.sets[s])}</span><span class="x" id="x${s}"></span></h3><div class="fig" data-s="${s}"><svg></svg><div class="tip"></div></div></div>`).join('');
+ const P={};
+ ids.forEach(s=>document.getElementById('x'+s).innerHTML=s===15?val(s,lastI(s)):val(s,lastI(s)));
+ sm.querySelectorAll('.fig').forEach(el=>{const s=+el.dataset.s,svg=el.querySelector('svg'),tip=el.querySelector('.tip'),vals=L(s),c=G[grp(s)][1],head=document.getElementById('x'+s);
+  const st={hov:null,sel:null,a0:null,drag:false};
+  watch(el,(W,H)=>{const m={l:24,r:4,t:6,b:16},X=i=>m.l+i/(N-1)*(W-m.l-m.r),Y=v=>H-m.b-(Math.log(v)-lo)/(hi-lo)*(H-m.t-m.b);
+   if(!vals){svg.innerHTML=`<text x="${W/2}" y="${H/2}" text-anchor="middle">Ainda em pré-venda, sem preço de lançamento</text>`;return}
+   let t=`<rect class="band" y="${m.t}" height="${H-m.t-m.b}" fill="var(--ink)" opacity=".08" visibility="hidden"/>`;
+   t+=[0.5,1,2,4].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v===1?'var(--axis)':'var(--grid)'}" stroke-width="${v===1?1.5:1}"/><text x="${m.l-4}" y="${Y(v)+4}" text-anchor="end" style="font-size:10px">${String(v).replace('.',',')}</text>`).join('');
+   if(ROT[grp(s)]){const x=X(idx(ROT[grp(s)]));t+=`<line x1="${x}" x2="${x}" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink2)" stroke-dasharray="3 3"/>`}
+   t+=`<text x="${m.l}" y="${H-2}" style="font-size:10px">${nm(M[0])}</text><text x="${W-m.r}" y="${H-2}" text-anchor="end" style="font-size:10px">${nm(M[N-1])}</text>`;
+   const bi=B(s).i;
+   t+=`<path d="${path(vals.map((v,i)=>i<=bi?v:null),X,Y)}" fill="none" stroke="${c}" stroke-width="2" stroke-dasharray="2 3" opacity=".8"/>`;
+   t+=`<path d="${path(vals.map((v,i)=>i>=bi?v:null),X,Y)}" fill="none" stroke="${c}" stroke-width="2" stroke-linejoin="round"/>`;
+   t+=`<g class="mk" visibility="hidden"><line y1="${m.t}" y2="${H-m.b}" stroke="var(--ink2)"/><circle r="4" fill="${c}" stroke="var(--bg)" stroke-width="2"/></g><rect class="hit" x="${m.l}" y="0" width="${W-m.l-m.r}" height="${H}" fill="transparent" style="cursor:crosshair"/>`;
+   svg.innerHTML=t;
+   const mk=svg.querySelector('.mk'),ln=mk.querySelector('line'),dt=mk.querySelector('circle'),band=svg.querySelector('.band'),r=svg.querySelector('.hit');
+   const at=e=>{const bb=svg.getBoundingClientRect();return Math.max(0,Math.min(N-1,Math.round((e.clientX-bb.left-m.l)/(W-m.l-m.r)*(N-1))))};
+   const render=()=>{const{hov,sel}=st;
+    if(sel){const v=pct(s,sel[0],sel[1]);head.innerHTML=v==null?muted('sem dado'):`<span style="color:${pcol(v)}">${pfmt(v)}</span>`;
+     band.setAttribute('x',X(sel[0]));band.setAttribute('width',Math.max(1,X(sel[1])-X(sel[0])));band.setAttribute('visibility','visible')}
+    else{head.innerHTML=val(s,hov==null?lastI(s):hov);band.setAttribute('visibility','hidden')}
+    const v=hov==null?null:vals[hov];
+    if(v==null)mk.setAttribute('visibility','hidden');else{const x=X(hov);ln.setAttribute('x1',x);ln.setAttribute('x2',x);dt.setAttribute('cx',x);dt.setAttribute('cy',Y(v));mk.setAttribute('visibility','visible')}
+    if(hov==null&&!sel){tip.style.display='none';return}
+    const i=hov??sel[1];let h;
+    if(sel){const[a,b]=sel,p=pct(s,a,b);h=`<b>${nm(M[a])} → ${nm(M[b])}</b>`+(p==null?'sem preço num dos meses':`<span>${usd(U(s)[a])} → ${usd(U(s)[b])}</span><span style="color:${pcol(p)};font-weight:600">${pfmt(p)}</span>`)}
+    else{const p=U(s)[i];h=`<b>${nm(M[i])}</b>`+(p==null?vazio(s,i):`${usd(p)}`+(i<bi?' · pré-venda':` · ${fx(vals[i])} do lançamento`)+`<br><span style="color:var(--ink2)">${fx(DATA.box[s][i])} do preço oficial</span>`)}
+    tip.innerHTML=h;tip.style.display='block';const x=X(i);tip.style.left=(x+10+tip.offsetWidth>W?Math.max(0,x-10-tip.offsetWidth):x+10)+'px';tip.style.top='-4px'};
+   r.onpointerdown=e=>{e.preventDefault();try{r.setPointerCapture(e.pointerId)}catch(_){}const i=at(e);st.drag=true;st.a0=i;st.sel=null;st.hov=i;render()};
+   r.onpointermove=e=>{const i=at(e);st.hov=i;if(st.drag&&i!==st.a0)st.sel=[Math.min(st.a0,i),Math.max(st.a0,i)];render()};
+   r.onpointerup=()=>{st.drag=false;render()};
+   r.onpointerleave=()=>{if(st.drag)return;st.hov=null;render()};
+   P[s]=()=>{st.sel=null;st.hov=null;render()};
+   render();
+  })});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')Object.values(P).forEach(f=>f())});
+}
+
+// 4. público dos DLCs
+{
+ const el=document.getElementById('f3'),svg=el.querySelector('svg'),D=DATA.dlc,ymax=4500;
+ watch(el,(W,H)=>{const m={l:48,r:20,t:16,b:28},X=i=>m.l+i/(N-1)*(W-m.l-m.r),Y=v=>H-m.b-v/ymax*(H-m.t-m.b);
+  let s=[0,1000,2000,3000,4000].map(v=>`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${v?'var(--grid)':'var(--axis)'}"/><text x="${m.l-8}" y="${Y(v)+4}" text-anchor="end">${v.toLocaleString('pt-BR')}</text>`).join('')+xTicks(X,H-m.b,W);
+  [['2025-09','Rotação 1'],['2026-07','Rotação 2']].forEach(([d,t])=>{const x=X(idx(d));s+=`<line x1="${x}" x2="${x}" y1="${m.t}" y2="${H-m.b}" stroke="var(--ink2)" stroke-dasharray="3 3"/><text x="${x+5}" y="${m.t+6}">${t}</text>`});
+  D.forEach(([d,c,n],k)=>{const x=X(idx(d)),y=Y(n),below=c==='Atlanta'||c==='Milwaukee',left=c==='Indianapolis'||x>W-120;
+   s+=`<circle cx="${x}" cy="${y}" r="5" fill="var(--ink)" stroke="var(--bg)" stroke-width="2"><title>DLC ${esc(c)}, ${nm(d)}: ${n.toLocaleString('pt-BR')} jogadores</title></circle><text x="${left?x-8:x+8}" y="${below?y+16:c==='Indianapolis'?y+4:y-8}" text-anchor="${left?'end':'start'}">${esc(c)} ${n.toLocaleString('pt-BR')}</text>`});
+  svg.innerHTML=s});
+}
+
+// 5. eventos
+{
+ const T={lancamento:'lançamento',reimpressao:'reimpressão',rotacao:'rotação',raridade:'raridade',produto:'produto'};
+ document.getElementById('ev').innerHTML=DATA.eventos.map(e=>`<tr><td>${esc(nm(e.mes+'-01'))}</td><td><span class="tag">${esc(T[e.tipo]||e.tipo)}</span></td><td>${esc(e.descricao)}</td><td>${esc(e.sets)}</td></tr>`).join('');
+}
+}
+</script>
+</body>
+</html>

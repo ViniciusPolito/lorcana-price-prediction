@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Booster boxes de Lorcana</title>
+<style>
+.nav{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}
+.nav a{font:14px system-ui,-apple-system,"Segoe UI",sans-serif;text-decoration:none;color:var(--ink);border:1px solid var(--ring,var(--line));background:var(--bg);border-radius:99px;padding:5px 14px}
+.nav a[aria-current]{background:var(--ink);color:var(--bg)}
+.back{display:inline-block;font-size:14px;color:var(--soft);text-decoration:none;margin-bottom:14px}
+.back:hover{color:var(--ink)}
+/* VOICE work: mapa técnico dos dados de preço do Lorcana, para o próprio usuário
+   IDEA a escada de produtos do TCG (case > box > pacote > carta), com as seis tintas do Lorcana como cores
+   PICTURE quatro degraus desenhados, cada um com contagem e faixa de preço em dez/26
+   COLOUR fundo branco, tinta #17141f, safira para cartas, âmbar para selados, rubi/esmeralda para perda/ganho
+   TYPE Fraunces 600 + Inter
+   LAYOUT título e números no topo; escada em largura total; depois raridades, achados, fontes, dicionário */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#14121a);--ink:light-dark(#17141f,#ece9f2);--soft:light-dark(#5d5868,#a9a3b5);--line:light-dark(#e4e1ea,#2c2836);--panel:light-dark(#f7f5fa,#1c1924);--em:light-dark(#1f7a2c,#4cc463);--am:light-dark(#b9780a,#f4b223);--st:light-dark(#7d8794,#9fa8b3);--ru:light-dark(#c1072b,#ff5a72);--sa:light-dark(#0079ad,#3db4ea);--amy:light-dark(#7c4182,#c48bd0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(26px,3.5vw,52px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.alt{background:var(--panel)}
+.wrap{max-width:1240px;margin:0 auto}
+h1,h2{font-family:Fraunces,Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0}
+h1{font-size:clamp(32px,4.4vw,48px)}
+h2{font-size:clamp(22px,2.6vw,30px);margin-bottom:6px}
+h3{font-size:16px;margin:0 0 8px}
+p{margin:.4em 0;max-width:70ch}
+.muted{color:var(--soft)}
+.head{display:grid;gap:20px;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);align-items:end}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(7em,1fr));gap:10px}
+.kpi{border-top:2px solid var(--ink);padding-top:6px}
+.kpi b{display:block;font:600 clamp(24px,3vw,32px)/1.1 Fraunces,Georgia,serif;white-space:nowrap}
+.kpi span{font-size:13px;color:var(--soft)}
+.ladder{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:28px;align-items:stretch}
+.step{position:relative;border-radius:10px;background:var(--panel);border:1px solid var(--line);border-top:6px solid var(--c);padding:14px 16px 16px}
+.step svg{width:100%;height:96px;display:block;margin-bottom:8px}
+.step .n{font:600 clamp(26px,3vw,36px)/1 Fraunces,Georgia,serif;white-space:nowrap}
+.bt td,.bt th{white-space:nowrap}.bt td:first-child{white-space:normal}.bt .r{text-align:right;font-variant-numeric:tabular-nums}
+.bt .up{color:var(--em);font-weight:600}.bt .dn{color:var(--ru);font-weight:600}
+.step .t{font-weight:600;margin-top:2px}
+.step .p{font-size:14px;color:var(--soft);margin-top:6px}
+.step .p b{color:var(--ink);white-space:nowrap}
+.step .x{position:absolute;right:-12px;top:44px;font:600 13px Inter;background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:2px 7px;z-index:1;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;font-size:14px;align-items:center}
+.chip{border:1px solid var(--line);border-left:4px solid var(--am);border-radius:6px;padding:3px 10px;background:var(--bg)}
+.chip b{font-variant-numeric:tabular-nums}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:32px}
+.rar{display:grid;gap:4px;margin-top:14px}
+.rr{display:grid;grid-template-columns:7.5em 3.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:14px;min-height:30px;border-bottom:1px solid var(--line)}
+.rr .c{color:var(--soft);text-align:right;font-variant-numeric:tabular-nums}
+.rr .v{text-align:right;font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+.track{position:relative;height:22px}
+.track .rg{position:absolute;top:10px;height:3px;background:color-mix(in srgb,var(--c) 35%,transparent);border-radius:2px}
+.track .md{position:absolute;top:4px;width:14px;height:14px;margin-left:-7px;border-radius:50%;background:var(--c)}
+.track .mx{position:absolute;top:3px;width:2px;height:16px;background:var(--c)}
+.axis{display:grid;grid-template-columns:7.5em 3.5em minmax(0,1fr) 5.5em;gap:10px;font-size:12px;color:var(--soft)}
+.axis div{position:relative;height:16px}
+.axis div span{position:absolute;transform:translateX(-50%);white-space:nowrap}
+.note{border-left:3px solid var(--amy);padding:8px 14px;background:var(--bg);font-size:15px;margin-top:16px;max-width:none}
+.heat{display:grid;grid-template-columns:180px repeat(34,minmax(13px,1fr));gap:2px;min-width:680px;font-size:13px}
+.heat .n{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;padding-right:6px}
+.heat .q{height:22px;border-radius:2px}
+.heat .sn{display:inline-block;width:1.6em;color:var(--soft);font-variant-numeric:tabular-nums}
+.heat .gs{grid-column:1/-1;font-size:12px;color:var(--soft);border-top:1px solid var(--line);padding-top:4px;margin-top:6px}
+.heat .gs:first-child{border-top:0;margin-top:0;padding-top:0}
+.heat .m{font-size:11px;color:var(--soft);white-space:nowrap}
+.scale{display:flex;align-items:center;gap:8px;font-size:13px;color:var(--soft);margin-top:12px;flex-wrap:wrap}
+.scale .g{width:180px;height:10px;border-radius:2px;background:linear-gradient(90deg,var(--ru),color-mix(in srgb,var(--ru) 12%,var(--bg)) 48%,color-mix(in srgb,var(--em) 12%,var(--bg)) 52%,var(--em))}
+.scroll{overflow-x:auto}
+.ch{display:grid;gap:2px;margin-top:14px;font-size:14px}
+.cr{display:grid;grid-template-columns:10.5em minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:center;padding:5px 0;border-bottom:1px solid var(--line)}
+.cr.h{font-size:13px;color:var(--soft);font-weight:600;border-bottom:1px solid var(--ink)}
+.cb{display:flex;align-items:center;gap:8px}
+.cb i{height:12px;border-radius:2px;background:var(--c);flex:none}
+.cb span{white-space:nowrap;font-variant-numeric:tabular-nums}
+.ic{font-size:11px;font-weight:600;color:#fff;background:var(--amy);border-radius:99px;padding:0 6px;margin-left:6px}
+.flow{display:grid;grid-template-columns:110px repeat(4,minmax(0,1fr));gap:10px 22px;margin-top:22px}
+.colh{font-size:13px;font-weight:600;color:var(--soft);padding-bottom:4px;border-bottom:1px solid var(--line)}
+.lane{font:600 18px/1.2 Fraunces,Georgia,serif;align-self:center}
+.lane small{display:block;font:400 13px Inter,sans-serif;color:var(--soft)}
+.cell{display:flex;flex-direction:column;justify-content:center}
+.node{position:relative;background:var(--bg);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:8px;padding:10px 12px;font-size:14px;line-height:1.4}
+.node b{display:block;font-size:15px}
+.node+.node{margin-top:8px}
+.arrow{position:absolute;right:-19px;top:50%;width:16px;height:2px;background:var(--st)}
+.arrow::after{content:"";position:absolute;right:-1px;top:-4px;border:5px solid transparent;border-left:7px solid var(--st);border-right:0}
+.tag{display:inline-block;font-size:12px;font-weight:600;padding:1px 8px;border-radius:99px;margin-top:6px;color:#fff;background:var(--c)}
+.ok{--c:var(--em)}.pend{--c:var(--st)}
+.legend{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;font-size:13px;color:var(--soft)}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--c)}
+.ver{font:600 13px Inter,sans-serif;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:99px;padding:4px 10px 4px 8px;margin-top:10px;cursor:pointer;display:inline-flex;align-items:center;gap:6px;min-height:32px}
+.ver::before{content:"";width:14px;height:11px;border:2px solid currentColor;border-radius:2px;background:radial-gradient(circle at 70% 35%,currentColor 1.5px,transparent 2px)}
+.ver:hover,.ver:focus-visible{border-color:var(--ink)}
+button.chip{font:inherit;color:inherit;cursor:pointer}
+button.chip:hover{border-color:var(--ink);border-left-color:var(--am)}
+.rn{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline dotted;text-underline-offset:3px}
+#pv{border:0;border-radius:14px;padding:0;width:min(92vw,420px);background:var(--bg);color:var(--ink);box-shadow:0 18px 50px rgb(0 0 0/.35)}
+#pv::backdrop{background:rgb(20 18 26/.55)}
+#pv img{display:block;width:100%;max-height:58vh;object-fit:contain;background:#fff;border-radius:14px 14px 0 0}
+#pv .tx{padding:14px 18px 18px}
+#pv h3{font:600 22px/1.15 Fraunces,Georgia,serif;margin:0 0 6px}
+#pv p{margin:0;font-size:15px}
+#pv .fx{position:absolute;top:8px;right:8px;width:36px;height:36px;border-radius:50%;border:0;background:rgb(0 0 0/.6);color:#fff;font-size:20px;cursor:pointer}
+details{margin-top:12px}
+summary{cursor:pointer;font-weight:600;padding:8px 0}
+table{border-collapse:collapse;width:100%;font-size:14px}
+th{text-align:left;font-size:13px;color:var(--soft);font-weight:600;border-bottom:1px solid var(--ink);padding:6px 8px}
+td{border-bottom:1px solid var(--line);padding:7px 8px;vertical-align:top}
+td code{font:600 13px ui-monospace,Consolas,monospace;color:var(--amy)}
+.ex{color:var(--soft);overflow-wrap:anywhere}
+@media(max-width:900px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}.step .x{display:none}}
+@media(max-width:860px){.flow{grid-template-columns:minmax(0,1fr);gap:8px}.colh{display:none}.lane{margin-top:18px;border-bottom:1px solid var(--ink);padding-bottom:4px}.arrow{display:none}.cell[data-s]::before{content:attr(data-s);font-size:12px;font-weight:600;color:var(--soft);margin-bottom:2px}.head,.two{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.rr,.axis{grid-template-columns:6.5em 0 minmax(0,1fr) 4.8em;gap:8px}.rr .c{display:none}.cr{grid-template-columns:7.5em minmax(0,1fr) minmax(0,1fr);gap:8px;font-size:13px}table{font-size:13px}th,td{padding:6px 4px}}
+</style>
+
+<section class="band">
+ <div class="wrap">
+  <div class="head">
+   <div>
+    <nav class="nav"><a href="index.html">Início</a><a href="mapa-dados.html" aria-current="page">Booster boxes</a><a href="analise.html">Por set</a><a href="cartas.html">Cartas</a></nav>
+    <h1>Temos o preço de tudo: boxes, pacotes e cartas avulsas</h1>
+    <p class="muted">Preço de mercado do TCGplayer (EUA) no dia 1 de cada mês, de mar/2024 a dez/2026, para todas as coleções do Lorcana. Os preços abaixo são de 01/12/2026, em dólar.</p>
+   </div>
+   <div class="kpis">
+    <div class="kpi"><b>4.008</b><span>produtos no catálogo</span></div>
+    <div class="kpi"><b>135.638</b><span>linhas de preço</span></div>
+    <div class="kpi"><b>34</b><span>meses de histórico</span></div>
+   </div>
+  </div>
+
+  <div class="ladder">
+   <div class="step" style="--c:var(--am)">
+    <svg viewBox="0 0 160 96" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M20 40 L80 22 L140 40 L140 86 L80 94 L20 86Z" fill="color-mix(in srgb,var(--am) 30%,var(--bg))" stroke="var(--am)" stroke-width="2"/><path d="M20 40 L80 54 L140 40 M80 54 L80 94" fill="none" stroke="var(--am)" stroke-width="2"/><path d="M38 52v30M56 56v32M104 56v32M122 52v30" stroke="var(--am)" stroke-width="1.5" opacity=".5"/></svg>
+    <div class="n">4 boxes</div><div class="t">Case</div>
+    <div class="p">Caixa lacrada de fábrica, vendida a lojas. Na base: 15, uma por coleção. Mediana de <b>$694</b> em dez/26.</div>
+    <button class="ver" data-k="case">Ver foto</button>
+    <span class="x">4 ›</span>
+   </div>
+   <div class="step" style="--c:var(--am)">
+    <svg viewBox="0 0 160 96" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><rect x="28" y="30" width="104" height="62" rx="4" fill="color-mix(in srgb,var(--am) 22%,var(--bg))" stroke="var(--am)" stroke-width="2"/><path d="M28 30 L44 14 H148 L132 30 M132 30 L148 14 V76 L132 92" fill="color-mix(in srgb,var(--am) 40%,var(--bg))" stroke="var(--am)" stroke-width="2" stroke-linejoin="round"/><g fill="var(--am)" opacity=".7"><rect x="38" y="40" width="10" height="44" rx="2"/><rect x="52" y="40" width="10" height="44" rx="2"/><rect x="66" y="40" width="10" height="44" rx="2"/><rect x="80" y="40" width="10" height="44" rx="2"/><rect x="94" y="40" width="10" height="44" rx="2"/><rect x="108" y="40" width="10" height="44" rx="2"/></g></svg>
+    <div class="n">24 pacotes</div><div class="t">Booster Box comum</div>
+    <div class="p">Preço oficial de <b>$143,76</b>. Na base: 15, um por coleção (14 lançadas e Into the Inkdark em pré-venda). Em dez/26, de <b>$116</b> a <b>$805</b>.</div>
+    <button class="ver" data-k="box">Ver foto</button>
+    <span class="x">24 ›</span>
+   </div>
+   <div class="step" style="--c:var(--am)">
+    <svg viewBox="0 0 160 96" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><path d="M56 10 h48 l4 6 -4 6 v60 l4 6 -4 6 h-48 l-4 -6 4 -6 v-60 l-4 -6z" fill="color-mix(in srgb,var(--am) 30%,var(--bg))" stroke="var(--am)" stroke-width="2" stroke-linejoin="round"/><circle cx="80" cy="52" r="15" fill="none" stroke="var(--am)" stroke-width="2"/><path d="M80 40 l4 8 9 1 -7 6 2 9 -8 -5 -8 5 2 -9 -7 -6 9 -1z" fill="var(--am)"/></svg>
+    <div class="n">12 cartas</div><div class="t">Booster Pack</div>
+    <div class="p">Preço oficial de <b>$5,99</b>. Na base: 15 normais e 15 sleeved. Em dez/26, de <b>$5</b> a <b>$29</b>. Comprar 24 pacotes soltos sai cerca de <b>13% mais</b> caro que o box.</div>
+    <button class="ver" data-k="pack">Ver foto</button>
+    <span class="x">12 ›</span>
+   </div>
+   <div class="step" style="--c:var(--sa)">
+    <svg viewBox="0 0 160 96" preserveAspectRatio="xMidYMax meet" aria-hidden="true"><g transform="rotate(-10 62 54)"><rect x="40" y="16" width="46" height="70" rx="5" fill="color-mix(in srgb,var(--st) 25%,var(--bg))" stroke="var(--st)" stroke-width="2"/></g><g transform="rotate(8 98 54)"><rect x="76" y="14" width="48" height="72" rx="5" fill="color-mix(in srgb,var(--sa) 22%,var(--bg))" stroke="var(--sa)" stroke-width="2"/><path d="M84 22 h32 v34 h-32z" fill="color-mix(in srgb,var(--sa) 45%,var(--bg))"/><path d="M86 62 h28 M86 68 h22 M86 74 h26" stroke="var(--sa)" stroke-width="2"/></g></svg>
+    <div class="n">3.820</div><div class="t">Cartas diferentes</div>
+    <div class="p">3.437 das 14 coleções, mais promos e cartas de Quest. A maioria tem versão normal e foil. Em dez/26, de <b>$0,02</b> a <b>$4.167</b>.</div>
+    <button class="ver" data-k="iconic">Ver a mais cara</button>
+   </div>
+  </div>
+  <div class="chips"><span class="muted">Outros selados:</span><button class="chip" data-k="starter">Starter decks <b>37</b></button><button class="chip" data-k="trove">Illumineer's Trove <b>15</b></button><button class="chip" data-k="display">Displays <b>12</b></button><button class="chip" data-k="bundle">Bundles <b>7</b></button><button class="chip" data-k="gift">Gift sets <b>7</b></button><button class="chip" data-k="starter2p">Coleções e kits <b>4</b></button><button class="chip" data-k="prerelease">Prerelease <b>3</b></button><button class="chip" data-k="quest">Illumineer's Quest <b>3</b></button><span class="muted">Clique para ver a foto.</span></div>
+<div id="pv" popover><button class="fx" popovertarget="pv" popovertargetaction="hide" aria-label="Fechar">×</button><img id="pvi" alt=""><div class="tx"><h3 id="pvt"></h3><p id="pvd"></p></div></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap two">
+  <div>
+   <h2>Cartas avulsas: o preço vem quase todo das raridades altas</h2>
+   <p class="muted">Clique no nome da raridade para ver uma carta de exemplo. Ponto é a mediana, a barra vai até o 90º percentil e o traço marca a carta mais cara. A escala é logarítmica: cada marca vale 10 vezes a anterior.</p>
+   <div class="rar" id="rar"></div>
+   <div class="axis" id="ax"><span></span><span></span><div></div><span></span></div>
+  </div>
+  <div>
+   <h3>O que isso diz sobre a sua tese das cartas do meta</h3>
+   <p>A mediana de uma comum é <b>$0,12</b> e a de uma incomum, <b>$0,17</b>. As comuns e incomuns mais caras da base estão entre <b>$5 e $8</b>, e todas são versões <b>Cold Foil</b>, como Merlin's Shop and Smithy (Hyperia City) e Hamm (Wilds Unknown).</p>
+   <p>Ou seja, existe carta de raridade baixa que vale dinheiro, mas o valor por unidade é pequeno. As taxas de venda (~13%) e o frete comem boa parte disso. Para dar lucro, o modelo do meta precisa achar cartas que <b>multiplicam</b> de preço, e vender em volume.</p>
+   <p class="note">Desde Fabled, toda coleção traz 2 cartas <b>Iconic</b>. A mediana delas é <b>$1.546</b>, e é isso que move o preço dos boxes mais novos (veja abaixo).</p>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>Booster boxes comuns: a maioria ficou abaixo do varejo até jul/26</h2>
+  <p class="muted" style="margin-bottom:0">Só o Booster Box comum, de 24 Booster Packs. O Collector Booster Display de Into the Inkdark ($1.319) fica de fora.</p>
+  <p class="muted">Preço do box dividido pelo MSRP (US$ 143,76) a cada mês. Vermelho é abaixo e verde é acima. Em jul/26 o mercado todo sobe, e a alta se mantém até dezembro. Foi o mesmo mês em que os sets 5 a 8 saíram do formato Core. O Fabled chegou a 7,2× e hoje está em 5,6×. A tabela abaixo tem os valores de cada box.</p>
+  <div class="scroll" style="margin-top:16px"><div class="heat" id="heat"></div></div>
+  <div class="scale"><span>0,5×</span><span class="g"></span><span>2× ou mais</span><span id="tip" style="margin-left:auto;color:var(--ink);font-weight:600"></span></div>
+  <h3 style="margin-top:30px;font-size:20px;font-family:Fraunces,Georgia,serif">Valor base e preço atual de cada box</h3>
+  <p class="muted">O preço oficial (MSRP) é o mesmo para todas as coleções: 24 pacotes × $5,99 = <b>$143,76</b>. O primeiro preço é o do primeiro mês com dado no TCGplayer, que muitas vezes é a pré-venda. Para as três primeiras coleções, o histórico começa depois do lançamento.</p>
+  <div class="scroll"><table class="bt"><thead><tr><th>Coleção</th><th>Lançamento</th><th class="r">Oficial</th><th class="r">Primeiro preço</th><th class="r">Mínimo</th><th class="r">Dez/26</th><th class="r">Dez/26 ÷ oficial</th></tr></thead><tbody id="bt"></tbody></table></div>
+ </div>
+</section>
+
+<section class="band alt">
+ <div class="wrap">
+  <h2>Box caro acompanha carta cara</h2>
+  <p class="muted">Soma do preço das cartas Enchanted, Iconic e Epic de cada coleção, ao lado do preço do box, em dez/26. As coleções com Iconic quase sempre têm box acima do varejo. Hyperia City ainda está abaixo porque é recente e segue sendo aberta. Esse vai ser o ponto de partida do cálculo de EV.</p>
+  <div class="ch" id="ch"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>De onde vem cada dado</h2>
+  <p class="muted">Os preços estão completos. Faltam o catálogo de atributos de jogo e a fonte de meta.</p>
+  <div class="flow">
+   <div></div><div class="colh">Origem</div><div class="colh">Coleta</div><div class="colh">Arquivo</div><div class="colh">Uso</div>
+   <div class="lane">Preços<small>quanto vale</small></div>
+   <div class="cell" data-s="Origem"><div class="node" style="--c:var(--sa)"><b>TCGplayer</b>Marketplace dos EUA, de onde sai o preço de referência.<span class="arrow"></span></div></div>
+   <div class="cell" data-s="Coleta"><div class="node ok"><b>tcgcsv.com</b>Espelho diário do TCGplayer, categoria 71, com arquivo desde 08/02/2024.<br><span class="tag">coletado</span><span class="arrow"></span></div></div>
+   <div class="cell" data-s="Arquivo"><div class="node ok"><b>dados/produtos.csv</b>Catálogo, uma linha por produto.</div><div class="node ok"><b>dados/precos.csv</b>Preço mensal, de mar/24 a dez/26.<span class="arrow"></span></div></div>
+   <div class="cell" data-s="Uso"><div class="node" style="--c:var(--am)"><b>Modelo 1: curva dos boxes</b>Box ÷ MSRP por mês desde o lançamento, mais o EV das avulsas.</div></div>
+   <div class="lane">Catálogo<small>o que a carta é</small></div>
+   <div class="cell" data-s="Origem"><div class="node" style="--c:var(--amy)"><b>lorcana-api.com</b>API aberta com tinta, custo, tipo, força e texto das cartas.<span class="arrow"></span></div></div>
+   <div class="cell" data-s="Coleta"><div class="node pend"><b>A fazer</b>A API respondeu. Falta ligar às cartas do TCGplayer pelo nome e número.<br><span class="tag">testado</span><span class="arrow"></span></div></div>
+   <div class="cell" data-s="Arquivo"><div class="node pend"><b>dados/cartas.csv</b>Atributos de jogo por carta.<span class="arrow"></span></div></div>
+   <div class="cell" data-s="Uso"><div class="node" style="--c:var(--em)"><b>Variáveis dos modelos</b>Ajudam a explicar por que uma comum vale mais que outra.</div></div>
+   <div class="lane">Meta<small>o que se joga</small></div>
+   <div class="cell" data-s="Origem"><div class="node" style="--c:var(--ru)"><b>inkdecks.com</b>Decklists de torneio. Bloqueia acesso automático (403).</div><div class="node" style="--c:var(--ru)"><b>lorcana.gg, disneylorcana.com</b>Relatórios de meta, abertos.</div><div class="node" style="--c:var(--ru)"><b>TopDeck.gg</b>API de torneios, sem confirmação de que cobre o Lorcana.<span class="arrow"></span></div></div>
+   <div class="cell" data-s="Coleta"><div class="node pend"><b>A decidir</b>Depende da fonte escolhida.<br><span class="tag">pendente</span><span class="arrow"></span></div></div>
+   <div class="cell" data-s="Arquivo"><div class="node pend"><b>dados/meta.csv</b>Carta, data e cópias nos decks do topo.<span class="arrow"></span></div></div>
+   <div class="cell" data-s="Uso"><div class="node" style="--c:var(--ru)"><b>Modelo 2: cartas do meta</b>Testa se as comuns e incomuns jogadas no meta valorizam.</div></div>
+  </div>
+  <div class="legend"><span class="ok"><i></i>coletado</span><span class="pend"><i></i>pendente</span><span>A borda das origens usa uma das seis tintas do Lorcana.</span></div>
+
+  <details>
+   <summary>Dicionário das colunas dos dois arquivos</summary>
+   <div class="two">
+    <div><h3>produtos.csv</h3><div class="scroll"><table><thead><tr><th>Coluna</th><th>O que é</th><th>Exemplo</th></tr></thead><tbody id="tp"></tbody></table></div></div>
+    <div><h3>precos.csv</h3><div class="scroll"><table><thead><tr><th>Coluna</th><th>O que é</th><th>Exemplo</th></tr></thead><tbody id="tq"></tbody></table></div></div>
+   </div>
+   <p class="muted" style="font-size:14px">77 produtos aparecem no histórico de preços mas já saíram do catálogo atual do TCGplayer. Eles ficam fora das contagens acima.</p>
+  </details>
+ </div>
+</section>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const usd=v=>'$'+(v>=100?Math.round(v).toLocaleString('pt-BR'):v.toLocaleString('pt-BR',{minimumFractionDigits:2,maximumFractionDigits:2}));
+
+// fotos: chave -> [título, explicação]; imagem em img/<chave>.jpg (TCGplayer)
+const K={
+ case:["Booster Box Case","Caixa lacrada de fábrica com 4 booster boxes. É vendida a lojas e distribuidores, quase nunca ao jogador. Na foto, o case de Wilds Unknown."],
+ box:["Booster Box","Caixa com 24 pacotes de 12 cartas, todos da mesma coleção. É o selado mais negociado e o foco do modelo 1."],
+ pack:["Booster Pack","Pacote com 12 cartas sortidas de uma coleção. Em dez/26, o de Wilds Unknown valia cerca de $9."],
+ trove:["Illumineer's Trove","Caixa para colecionador com alguns booster packs e acessórios, como marcadores e caixa para guardar cartas."],
+ starter:["Starter Deck","Deck pronto para jogar, montado em duas tintas. Na foto, um da The First Chapter (Esmeralda e Rubi)."],
+ starter2p:["2-Player Starter Set","Kit para duas pessoas começarem a jogar, com decks prontos. Entra no grupo coleções e kits."],
+ display:["Display","Caixa de loja com várias unidades do mesmo produto. Na foto, um display de 2-Player Starter Sets."],
+ bundle:["Bundle","Pacotes vendidos juntos com itens extras. Na foto, o Best Buddies Bundle de Wilds Unknown."],
+ gift:["Gift Set","Caixa de presente com pacotes e itens extras. Na foto, o de Into the Inklands."],
+ prerelease:["Prerelease Box","Kit dos eventos de pré-lançamento, que acontecem nas lojas antes da coleção sair."],
+ quest:["Illumineer's Quest","Jogo cooperativo contra o próprio jogo, com cartas exclusivas da raridade Quest. Na foto, Palace Heist."],
+ common:["Common","Luisa Madrigal, Pushing Through. A comum mais cara de Wilds Unknown: $1,53 na versão Cold Foil. A versão normal vale centavos."],
+ uncommon:["Uncommon","Hamm, Piggy Bank. $7,11 na versão Cold Foil, uma das incomuns mais caras da base."],
+ rare:["Rare","Mrs. Incredible, Super Stretchy. $4,34."],
+ superrare:["Super Rare","Elinor, Renowned Diplomat. $9,53 na versão Cold Foil."],
+ legendary:["Legendary","Snow White, Merry as the Morning. $6,95 na versão foil."],
+ epic:["Epic","Woody, Waiting for a Friend. $5,07. Epic é uma versão de arte alternativa de uma carta da coleção."],
+ enchanted:["Enchanted","Alien, True Believer. $292,93. Arte estendida e foil, com cerca de 18 por coleção."],
+ iconic:["Iconic","Buzz Lightyear, Jungle Ranger. $3.534,89 em dez/26. Só 2 por coleção desde Fabled, e são elas que puxam o preço dos boxes novos."]};
+const key=n=>n.toLowerCase().replace(/\s/g,'');
+const pv=document.getElementById('pv');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(!b||!K[b.dataset.k])return;const[t,d]=K[b.dataset.k];const im=document.getElementById('pvi');im.src='img/'+b.dataset.k+'.jpg';im.alt=t;document.getElementById('pvt').textContent=t;document.getElementById('pvd').textContent=d;try{pv.showPopover()}catch(_){}});
+
+// raridades: [nome, qtd, mediana, p90, máx] em dez/26
+const R=[["Iconic",12,1545.98,3489.73,4166.67],["Enchanted",240,88.16,300.14,1609.03],["Promo",229,10.47,116.29,3979],["Epic",108,3.62,13.01,43.72],["Legendary",175,2.49,19.43,80.86],["Super Rare",260,.5,3.51,18.92],["Rare",684,.3,1.21,16.21],["Quest",111,.3,1.39,11.43],["Uncommon",768,.17,.5,8.35],["Common",1029,.12,.26,2.75]];
+const lo=Math.log10(.05),hi=Math.log10(5000),pos=v=>((Math.log10(v)-lo)/(hi-lo)*100).toFixed(2)+'%';
+const hot=n=>["Iconic","Enchanted","Promo"].includes(n)?'var(--amy)':'var(--sa)';
+document.getElementById('rar').innerHTML=R.map(([n,q,md,p9,mx])=>`<div class="rr" style="--c:${hot(n)}"><span>${K[key(n)]?`<button class="rn" data-k="${key(n)}">${esc(n)}</button>`:esc(n)}</span><span class="c">${q.toLocaleString('pt-BR')}</span><div class="track"><span class="rg" style="left:${pos(md)};width:calc(${pos(p9)} - ${pos(md)})"></span><span class="md" style="left:${pos(md)}"></span><span class="mx" style="left:${pos(mx)}"></span></div><span class="v">${usd(md)}</span></div>`).join('');
+document.querySelector('#ax div').innerHTML=[.1,1,10,100,1000].map(v=>`<span style="left:${pos(v)}">${usd(v).replace(',00','')}</span>`).join('');
+
+// mapa de calor: box ÷ MSRP
+const M=["24-03","24-04","24-05","24-06","24-07","24-08","24-09","24-10","24-11","24-12","25-01","25-02","25-03","25-04","25-05","25-06","25-07","25-08","25-09","25-10","25-11","25-12","26-01","26-02","26-03","26-04","26-05","26-06","26-07","26-08","26-09","26-10","26-11","26-12"];
+const _=null;
+const H=[["The First Chapter",[1.61,1.86,1.53,1.57,1.61,1.62,1.43,1.58,2.16,2.17,2.35,2.33,2.32,2.92,2.85,2.48,2.3,1.62,1.62,2.31,2.19,2.01,2.01,1.96,2.03,2.15,2.33,2.37,3.36,3.19,3.39,3.41,3.04,2.89]],["Rise of the Floodborn",[.84,.88,.86,.91,.89,.94,1.02,1,1.06,.95,.97,1.03,1.04,1.08,1.17,1.13,1.11,.97,.97,.98,1.02,1.03,.84,.96,.94,.86,.98,1.05,1.17,1.16,1.18,1.19,1.18,1.2]],["Into the Inklands",[.87,.79,.77,.79,.73,.77,.78,.75,.8,.8,.72,.67,.57,.53,.57,.52,.53,.59,.6,.58,.56,.53,.47,.52,.51,.54,.61,.59,.71,.79,.83,.88,.85,.81]],["Ursula's Return",[_,_,.89,.84,.75,.67,.68,.65,.62,.59,.63,.62,.64,.63,.65,.59,.58,.56,.56,.49,.49,.5,.47,.5,.54,.55,.61,.68,.75,.88,.83,.87,.9,.89]],["Shimmering Skies",[_,_,_,_,1.03,.81,.78,.74,.71,.75,.77,.73,.75,.74,.73,.7,.71,.64,.69,.71,.77,.7,.61,.55,.56,.55,.68,.68,1.01,.98,.95,.98,1.03,1.01]],["Azurite Sea",[_,_,_,_,_,_,_,.86,.77,.71,.75,.69,.68,.71,.67,.64,.65,.65,.66,.66,.64,.6,.65,.64,.62,.61,.65,.67,.75,.77,.79,.82,.84,.83]],["Archazia's Island",[_,_,_,_,_,_,_,_,_,_,.94,.89,.79,.87,.84,.77,.71,.64,.64,.63,.6,.59,.64,.67,.61,.66,.68,.65,.79,.81,.91,.94,1.04,.92]],["Reign of Jafar",[_,_,_,_,_,_,_,_,_,_,_,_,_,.87,.8,.82,.71,.66,.62,.62,.64,.57,.56,.63,.62,.63,.67,.65,1.07,.89,.94,1.05,1.09,1.08]],["Fabled",[_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,.96,.94,1.02,.85,.89,1.05,1.17,1.69,2.24,2.72,3.7,7.2,6.77,5.75,5.74,5.73,5.6]],["Whispers in the Well",[_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,1.09,.89,.78,.75,.81,.78,.76,.67,.75,1.31,1.3,1.37,1.67,1.49,1.6]],["Winterspell",[_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,1.08,1.05,.92,.73,.8,.82,.76,1.42,1.37,1.71,1.85,1.69,1.55]],["Wilds Unknown",[_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,1.05,.93,1,1.02,1.62,1.56,1.56,1.65,1.6,1.53]],["Attack of the Vine!",[_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,1.39,1.37,1.59,1.4,1.46,1.36,1.23,1.23]],["Hyperia City",[_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,1.9,1.65,1.33,.96,.93]],["Into the Inkdark",[_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,_,2.08,1.98]]];
+const col=v=>{const l=Math.log2(v),t=Math.min(1,Math.abs(l));return`color-mix(in srgb,var(${l<0?'--ru':'--em'}) ${Math.round(10+t*90)}%,var(--bg))`};
+const fx=v=>v.toFixed(2).replace('.',',')+'×';
+const mes=m=>['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'][+m.slice(3)-1]+'/'+m.slice(0,2);
+const G={0:'Sets 1 a 4 · fora do Core desde set/25',4:'Sets 5 a 8 · fora do Core desde jul/26',8:'Sets 9 a 15 · no Core hoje'};
+let h=H.map(([n,vs],k)=>(G[k]?`<div class="gs">${esc(G[k])}</div>`:'')+`<div class="n" title="${esc(n)}"><span class="sn">${k+1}</span>${esc(n)}</div>`+vs.map((v,i)=>v==null?'<div></div>':`<div class="q" style="background:${col(v)}" data-t="${esc(n)}, ${mes(M[i])}: ${fx(v)}" title="${esc(n)}, ${mes(M[i])}: ${fx(v)}"></div>`).join('')).join('');
+h+='<div></div>'+M.map((m,i)=>`<div class="m">${i%6===0?esc(mes(m)):''}</div>`).join('');
+const heat=document.getElementById('heat');heat.innerHTML=h;
+const tip=document.getElementById('tip');
+heat.addEventListener('pointerover',e=>{const t=e.target.dataset&&e.target.dataset.t;if(t)tip.textContent=t});
+
+// valor base de cada box: [coleção, lançamento, 1º mês com preço, 1º preço, mínimo, mês do mínimo, dez/26]
+const B=[["The First Chapter","2023-08","2024-03",230.78,206.09,"2024-09",415.31],["Rise of the Floodborn","2023-11","2024-03",120.11,120.08,"2026-01",173.05],["Into the Inklands","2024-02","2024-03",125.01,67.8,"2026-01",115.77],["Ursula's Return","2024-05","2024-05",127.53,67.19,"2026-01",127.38],["Shimmering Skies","2024-08","2024-07",148.41,78.79,"2026-04",145.65],["Azurite Sea","2024-11","2024-10",124.13,86.39,"2025-12",119.79],["Archazia's Island","2025-03","2025-01",134.48,85.16,"2025-12",132.81],["Reign of Jafar","2025-05","2025-04",124.44,80.53,"2026-01",154.6],["Fabled","2025-08","2025-08",137.62,122.14,"2025-11",804.75],["Whispers in the Well","2025-11","2025-10",157.33,96.9,"2026-05",230.46],["Winterspell","2026-02","2025-12",154.68,105.11,"2026-03",222.3],["Wilds Unknown","2026-05","2026-03",151.46,132.99,"2026-04",220.16],["Attack of the Vine!","2026-07","2026-05",199.67,177.12,"2026-12",177.12],["Hyperia City","2026-10","2026-08",273.82,133.92,"2026-12",133.92],["Into the Inkdark","2027-02","2026-11",299.33,283.99,"2026-12",283.99]];
+const ym=s=>mes(s.slice(2));
+document.getElementById('bt').innerHTML=B.map(([n,l,f,fp,mn,mm,dz])=>{const r=dz/143.76;return`<tr><td>${esc(n)}</td><td>${esc(ym(l))}</td><td class="r">$143,76</td><td class="r">${usd(fp)} <span class="muted">${esc(ym(f))}</span></td><td class="r">${usd(mn)} <span class="muted">${esc(ym(mm))}</span></td><td class="r"><b>${usd(dz)}</b></td><td class="r ${r>=1?'up':'dn'}">${fx(r)}</td></tr>`}).join('');
+
+// valor das cartas caras x preço do box, dez/26 (true = coleção com Iconic)
+const C=[["Fabled",15376,804.75,1],["The First Chapter",2958,415.31,0],["Whispers in the Well",5943,230.46,1],["Winterspell",6504,222.3,1],["Wilds Unknown",6577,220.16,1],["Attack of the Vine!",5424,177.12,1],["Rise of the Floodborn",947,173.05,0],["Reign of Jafar",3112,154.6,0],["Shimmering Skies",1370,145.65,0],["Hyperia City",4940,133.92,1],["Archazia's Island",2389,132.81,0],["Ursula's Return",1166,127.38,0],["Azurite Sea",1136,119.79,0],["Into the Inklands",1178,115.77,0]];
+const mc=Math.max(...C.map(c=>c[1])),mb=Math.max(...C.map(c=>c[2]));
+document.getElementById('ch').innerHTML='<div class="cr h"><span>Coleção</span><span>Enchanted + Iconic + Epic</span><span>Booster box (MSRP $143,76)</span></div>'+C.map(([n,c,b,ic])=>`<div class="cr"><span>${esc(n)}${ic?'<span class="ic">Iconic</span>':''}</span><div class="cb" style="--c:var(--amy)"><i style="width:${c/mc*78}%"></i><span>${usd(c)}</span></div><div class="cb" style="--c:${b>=143.76?'var(--em)':'var(--ru)'}"><i style="width:${b/mb*78}%"></i><span>${usd(b)}</span></div></div>`).join('');
+
+// dicionário
+const P=[["productId","Código do produto no TCGplayer. Liga os dois arquivos.","559513"],["groupId","Código da coleção.","23536"],["colecao","Nome da coleção.","Shimmering Skies"],["lancamento","Data de lançamento.","2024-08-09"],["nome","Nome da carta ou do produto.","Clarabelle - Contented Wallflower"],["numero","Número na coleção. Vazio para selados.","90/204"],["raridade","Common, Rare, Enchanted, Iconic e outras. Vazio para selados.","Uncommon"],["tipo","carta ou selado.","carta"]];
+const Q=[["data","Dia do snapshot, sempre o dia 1.","2025-03-01"],["groupId","Código da coleção.","23536"],["productId","Liga ao catálogo.","561302"],["variante","Normal, Cold Foil, Holofoil ou Foil. Uma carta pode ter duas linhas no mesmo mês.","Cold Foil"],["market","Preço médio das vendas recentes, em US$. É o principal.","11.21"],["low","Menor anúncio à venda.","9.00"],["mid","Anúncio mediano.","11.23"]];
+const rows=a=>a.map(([c,d,e])=>`<tr><td><code>${esc(c)}</code></td><td>${esc(d)}</td><td class="ex">${esc(e)}</td></tr>`).join('');
+document.getElementById('tp').innerHTML=rows(P);document.getElementById('tq').innerHTML=rows(Q);
+}
+</script>

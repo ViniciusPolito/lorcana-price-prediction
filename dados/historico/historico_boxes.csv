@@ -1,0 +1,307 @@
+data,set,colecao,productId,nome,numero,raridade,variante,market,low,mid,pre_venda
+2024-03-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,230.78,229.99,248.95,False
+2024-04-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,267.11,270.0,282.47,False
+2024-05-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,219.47,219.99,274.98,False
+2024-06-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,226.35,219.99,274.92,False
+2024-07-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,232.16,224.99,289.85,False
+2024-08-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,232.73,220.0,250.5,False
+2024-09-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,206.09,209.98,249.0,False
+2024-10-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,227.35,220.0,249.99,False
+2024-11-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,310.18,305.0,359.99,False
+2024-12-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,312.57,297.7,324.99,False
+2025-01-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,337.55,332.48,350.0,False
+2025-02-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,334.93,327.0,350.0,False
+2025-03-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,333.31,330.0,362.5,False
+2025-04-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,419.97,424.99,499.99,False
+2025-05-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,410.28,365.0,410.27,False
+2025-06-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,356.32,349.99,407.97,False
+2025-07-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,330.96,297.48,400.0,False
+2025-08-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,232.52,215.0,310.0,False
+2025-09-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,232.35,220.0,310.0,False
+2025-10-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,331.82,300.0,400.0,False
+2025-11-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,314.38,298.0,399.99,False
+2025-12-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,289.27,276.9,375.99,False
+2026-01-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,288.27,280.98,399.99,False
+2026-02-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,281.29,284.61,375.99,False
+2026-03-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,292.39,291.51,399.99,False
+2026-04-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,308.57,319.27,399.99,False
+2026-05-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,334.39,337.95,399.99,False
+2026-06-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,341.06,350.0,400.0,False
+2026-07-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,482.91,480.0,549.99,False
+2026-08-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,458.41,430.0,500.0,False
+2026-09-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,487.59,475.0,550.0,False
+2026-10-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,490.7,499.99,624.99,False
+2026-11-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,436.6,406.99,550.0,False
+2026-12-01,1,The First Chapter,485256,The First Chapter Booster Box,,,Normal,415.31,415.0,549.98,False
+2024-03-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,120.11,117.64,139.99,False
+2024-04-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,126.94,120.0,146.99,False
+2024-05-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,124.07,123.36,149.99,False
+2024-06-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,130.99,129.0,144.99,False
+2024-07-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,128.09,125.0,144.48,False
+2024-08-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,135.08,130.0,144.99,False
+2024-09-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,146.14,133.75,148.74,False
+2024-10-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,143.49,143.96,149.99,False
+2024-11-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,152.6,135.0,157.0,False
+2024-12-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,136.64,134.0,150.0,False
+2025-01-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,139.19,134.79,149.97,False
+2025-02-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,147.54,133.95,159.3,False
+2025-03-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,149.66,143.99,159.0,False
+2025-04-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,155.75,149.99,179.99,False
+2025-05-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,168.61,163.0,179.97,False
+2025-06-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,161.96,163.65,179.97,False
+2025-07-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,159.29,154.0,175.0,False
+2025-08-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,138.84,125.99,170.0,False
+2025-09-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,138.78,129.68,160.0,False
+2025-10-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,140.53,135.0,175.0,False
+2025-11-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,146.17,140.0,175.0,False
+2025-12-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,147.61,119.99,164.48,False
+2026-01-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,120.08,139.99,175.0,False
+2026-02-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,137.78,136.98,172.49,False
+2026-03-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,134.56,124.99,163.96,False
+2026-04-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,123.68,99.99,163.96,False
+2026-05-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,141.42,145.0,174.99,False
+2026-06-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,150.38,134.99,164.99,False
+2026-07-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,168.59,163.96,189.99,False
+2026-08-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,167.09,164.95,179.99,False
+2026-09-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,169.9,164.69,179.99,False
+2026-10-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,171.63,147.0,183.99,False
+2026-11-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,169.49,164.95,187.4,False
+2026-12-01,2,Rise of the Floodborn,516276,Rise of the Floodborn Booster Box,,,Normal,173.05,155.0,180.65,False
+2024-03-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,125.01,121.98,136.88,False
+2024-04-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,113.97,114.5,128.05,False
+2024-05-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,110.48,109.0,128.4,False
+2024-06-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,113.63,100.0,124.99,False
+2024-07-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,105.08,104.0,124.96,False
+2024-08-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,110.31,100.0,124.95,False
+2024-09-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,112.04,104.99,120.0,False
+2024-10-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,108.06,102.6,120.0,False
+2024-11-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,115.12,112.0,129.99,False
+2024-12-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,115.64,100.0,120.05,False
+2025-01-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,103.09,91.99,119.99,False
+2025-02-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,96.48,88.49,118.5,False
+2025-03-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,82.06,68.95,119.95,False
+2025-04-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,76.6,76.95,111.18,False
+2025-05-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,81.54,76.95,117.99,False
+2025-06-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,74.27,74.09,115.69,False
+2025-07-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,76.78,68.99,115.69,False
+2025-08-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,85.16,82.0,114.49,False
+2025-09-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,86.94,72.99,114.49,False
+2025-10-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,83.42,78.01,110.0,False
+2025-11-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,81.22,63.0,106.36,False
+2025-12-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,76.74,64.99,96.74,False
+2026-01-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,67.8,65.95,96.74,False
+2026-02-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,75.05,66.66,99.95,False
+2026-03-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,73.91,60.0,105.09,False
+2026-04-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,78.31,59.99,110.0,False
+2026-05-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,87.78,85.0,110.0,False
+2026-06-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,85.33,82.99,110.0,False
+2026-07-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,102.31,109.99,124.99,False
+2026-08-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,114.02,110.0,131.0,False
+2026-09-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,119.79,114.99,140.0,False
+2026-10-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,126.28,104.0,140.0,False
+2026-11-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,122.57,112.0,143.99,False
+2026-12-01,3,Into the Inklands,531521,Into the Inklands Booster Box,,,Normal,115.77,99.99,130.0,False
+2024-05-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,127.53,124.43,137.73,True
+2024-06-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,120.61,111.62,128.71,False
+2024-07-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,107.31,100.0,123.38,False
+2024-08-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,96.94,97.0,114.69,False
+2024-09-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,98.43,85.0,114.95,False
+2024-10-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,93.82,87.99,114.37,False
+2024-11-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,88.49,86.77,110.5,False
+2024-12-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,84.62,83.51,109.99,False
+2025-01-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,90.37,74.99,109.99,False
+2025-02-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,89.64,75.01,110.0,False
+2025-03-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,92.25,83.99,113.17,False
+2025-04-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,91.06,84.99,111.98,False
+2025-05-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,93.39,90.0,111.98,False
+2025-06-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,84.73,83.53,109.99,False
+2025-07-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,83.55,83.53,109.48,False
+2025-08-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,80.21,69.99,100.0,False
+2025-09-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,80.05,75.0,100.09,False
+2025-10-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,69.87,69.87,100.0,False
+2025-11-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,70.71,69.99,100.05,False
+2025-12-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,72.53,67.99,90.0,False
+2026-01-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,67.19,64.7,99.0,False
+2026-02-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,71.91,69.83,100.0,False
+2026-03-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,77.71,59.0,105.0,False
+2026-04-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,79.23,70.0,105.0,False
+2026-05-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,87.81,84.32,111.98,False
+2026-06-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,97.93,87.99,111.42,False
+2026-07-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,107.42,105.0,131.1,False
+2026-08-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,127.2,119.99,141.49,False
+2026-09-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,119.28,119.96,143.99,False
+2026-10-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,125.46,119.95,149.95,False
+2026-11-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,129.54,120.0,154.99,False
+2026-12-01,4,Ursula's Return,543859,Ursula's Return Booster Box,,,Normal,127.38,120.0,141.98,False
+2024-07-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,148.41,142.0,146.3,True
+2024-08-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,116.02,112.99,123.51,True
+2024-09-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,111.55,105.0,117.02,False
+2024-10-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,105.84,95.99,118.95,False
+2024-11-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,102.04,94.99,120.0,False
+2024-12-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,107.42,98.0,119.95,False
+2025-01-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,110.37,109.98,120.0,False
+2025-02-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,104.33,99.0,119.0,False
+2025-03-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,107.79,104.95,119.88,False
+2025-04-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,106.62,99.99,119.99,False
+2025-05-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,104.57,104.02,115.05,False
+2025-06-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,101.05,100.44,115.09,False
+2025-07-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,101.73,100.0,115.29,False
+2025-08-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,92.54,84.99,114.95,False
+2025-09-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,98.81,92.0,115.09,False
+2025-10-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,102.01,100.0,119.99,False
+2025-11-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,110.35,104.98,118.98,False
+2025-12-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,100.87,95.0,114.46,False
+2026-01-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,88.16,79.99,108.95,False
+2026-02-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,79.61,74.99,110.0,False
+2026-03-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,80.81,77.2,111.26,False
+2026-04-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,78.79,79.49,110.63,False
+2026-05-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,97.5,98.0,119.44,False
+2026-06-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,97.41,98.0,115.99,False
+2026-07-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,145.84,140.0,153.1,False
+2026-08-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,140.97,123.74,144.72,False
+2026-09-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,136.41,123.74,145.0,False
+2026-10-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,140.6,130.0,150.83,False
+2026-11-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,147.93,143.99,174.97,False
+2026-12-01,5,Shimmering Skies,555130,Shimmering Skies Booster Box,,,Normal,145.65,139.96,151.65,False
+2024-10-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,124.13,121.24,121.83,True
+2024-11-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,111.14,110.0,120.42,True
+2024-12-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,102.72,98.0,115.0,False
+2025-01-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,107.43,95.0,121.24,False
+2025-02-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,99.33,94.7,119.0,False
+2025-03-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,97.3,91.34,116.98,False
+2025-04-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,102.31,99.0,116.98,False
+2025-05-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,96.57,88.99,105.93,False
+2025-06-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,92.41,82.99,110.0,False
+2025-07-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,92.93,82.99,109.97,False
+2025-08-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,93.4,90.0,109.99,False
+2025-09-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,94.69,90.0,109.99,False
+2025-10-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,94.37,89.58,110.0,False
+2025-11-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,91.55,90.0,109.99,False
+2025-12-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,86.39,76.89,100.0,False
+2026-01-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,93.44,88.59,105.72,False
+2026-02-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,91.38,80.0,104.99,False
+2026-03-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,88.73,75.0,104.99,False
+2026-04-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,87.66,75.0,109.97,False
+2026-05-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,92.95,90.0,109.99,False
+2026-06-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,96.32,90.0,106.44,False
+2026-07-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,107.31,109.94,129.46,False
+2026-08-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,110.11,103.99,124.53,False
+2026-09-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,113.7,103.99,126.67,False
+2026-10-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,117.25,100.0,130.97,False
+2026-11-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,121.33,109.63,137.07,False
+2026-12-01,6,Azurite Sea,578093,Azurite Sea Booster Box,,,Normal,119.79,105.0,129.99,False
+2025-01-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,134.48,134.48,134.49,True
+2025-02-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,127.68,126.57,127.55,True
+2025-03-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,113.98,111.99,119.7,True
+2025-04-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,125.33,125.99,135.0,False
+2025-05-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,120.11,123.19,130.0,False
+2025-06-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,110.39,105.0,119.99,False
+2025-07-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,101.39,98.2,113.15,False
+2025-08-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,92.35,79.99,108.0,False
+2025-09-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,91.89,85.0,107.95,False
+2025-10-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,90.87,83.0,104.95,False
+2025-11-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,86.42,75.0,100.0,False
+2025-12-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,85.16,82.01,100.0,False
+2026-01-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,92.51,92.51,105.0,False
+2026-02-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,95.82,95.0,105.0,False
+2026-03-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,87.77,87.58,104.99,False
+2026-04-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,95.37,89.99,105.0,False
+2026-05-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,97.59,89.99,105.0,False
+2026-06-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,93.83,89.99,104.49,False
+2026-07-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,114.2,107.99,121.44,False
+2026-08-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,116.68,110.49,127.05,False
+2026-09-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,130.78,175.99,199.99,False
+2026-10-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,134.47,149.99,174.99,False
+2026-11-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,149.24,134.49,170.0,False
+2026-12-01,7,Archazia's Island,607758,Archazia's Island Booster Box,,,Normal,132.81,129.95,159.8,False
+2025-04-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,124.44,115.0,124.98,True
+2025-05-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,114.5,114.44,120.0,True
+2025-06-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,117.2,114.97,122.62,False
+2025-07-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,101.96,99.9,115.0,False
+2025-08-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,95.21,93.99,110.0,False
+2025-09-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,88.86,88.68,108.67,False
+2025-10-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,88.58,88.58,108.62,False
+2025-11-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,91.55,83.75,109.25,False
+2025-12-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,81.85,79.99,106.5,False
+2026-01-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,80.53,75.99,99.99,False
+2026-02-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,90.31,86.98,100.0,False
+2026-03-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,89.55,86.99,100.0,False
+2026-04-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,90.59,86.0,99.99,False
+2026-05-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,95.93,89.99,118.47,False
+2026-06-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,93.77,82.99,108.48,False
+2026-07-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,153.2,145.0,175.99,False
+2026-08-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,128.15,120.74,159.0,False
+2026-09-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,135.4,134.0,176.05,False
+2026-10-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,151.5,148.99,179.5,False
+2026-11-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,156.2,151.49,183.09,False
+2026-12-01,8,Reign of Jafar,623064,Reign of Jafar Booster Box,,,Normal,154.6,150.0,175.0,False
+2025-08-01,9,Fabled,645298,Fabled Booster Box,,,Normal,137.62,129.99,137.88,True
+2025-09-01,9,Fabled,645298,Fabled Booster Box,,,Normal,135.56,144.99,168.0,False
+2025-10-01,9,Fabled,645298,Fabled Booster Box,,,Normal,146.58,140.99,149.99,False
+2025-11-01,9,Fabled,645298,Fabled Booster Box,,,Normal,122.14,110.0,134.99,False
+2025-12-01,9,Fabled,645298,Fabled Booster Box,,,Normal,128.27,120.0,141.5,False
+2026-01-01,9,Fabled,645298,Fabled Booster Box,,,Normal,150.61,134.99,161.35,False
+2026-02-01,9,Fabled,645298,Fabled Booster Box,,,Normal,167.87,134.99,179.98,False
+2026-03-01,9,Fabled,645298,Fabled Booster Box,,,Normal,243.55,239.99,270.5,False
+2026-04-01,9,Fabled,645298,Fabled Booster Box,,,Normal,322.1,346.97,375.0,False
+2026-05-01,9,Fabled,645298,Fabled Booster Box,,,Normal,391.63,389.99,449.99,False
+2026-06-01,9,Fabled,645298,Fabled Booster Box,,,Normal,532.3,541.96,600.0,False
+2026-07-01,9,Fabled,645298,Fabled Booster Box,,,Normal,1034.98,999.99,1499.99,False
+2026-08-01,9,Fabled,645298,Fabled Booster Box,,,Normal,973.83,845.94,1100.0,False
+2026-09-01,9,Fabled,645298,Fabled Booster Box,,,Normal,827.21,818.99,1000.0,False
+2026-10-01,9,Fabled,645298,Fabled Booster Box,,,Normal,824.72,845.0,1077.89,False
+2026-11-01,9,Fabled,645298,Fabled Booster Box,,,Normal,823.06,799.69,1000.0,False
+2026-12-01,9,Fabled,645298,Fabled Booster Box,,,Normal,804.75,799.97,985.0,False
+2025-10-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,157.33,159.85,159.88,True
+2025-11-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,127.63,119.83,141.34,True
+2025-12-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,111.61,105.61,120.49,False
+2026-01-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,108.53,99.99,118.95,False
+2026-02-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,116.2,105.0,117.99,False
+2026-03-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,112.28,98.0,118.83,False
+2026-04-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,109.46,105.0,115.0,False
+2026-05-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,96.9,101.22,114.99,False
+2026-06-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,107.89,107.0,119.99,False
+2026-07-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,187.9,164.99,200.0,False
+2026-08-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,187.26,195.0,205.0,False
+2026-09-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,197.45,194.68,229.99,False
+2026-10-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,240.36,244.95,279.95,False
+2026-11-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,214.88,199.0,226.25,False
+2026-12-01,10,Whispers in the Well,652703,Whispers in the Well Booster Box,,,Normal,230.46,229.44,249.99,False
+2025-12-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,154.68,150.0,155.83,True
+2026-01-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,151.56,130.0,143.47,True
+2026-02-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,131.83,124.0,133.9,True
+2026-03-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,105.11,101.0,120.0,False
+2026-04-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,114.94,104.99,122.5,False
+2026-05-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,117.37,107.89,123.31,False
+2026-06-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,108.65,95.31,121.19,False
+2026-07-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,203.72,209.99,248.45,False
+2026-08-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,197.35,190.0,237.5,False
+2026-09-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,245.89,234.99,293.95,False
+2026-10-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,266.19,259.99,287.0,False
+2026-11-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,243.34,229.93,261.0,False
+2026-12-01,11,Winterspell,664819,Winterspell Booster Box,,,Normal,222.3,216.0,250.0,False
+2026-03-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,151.46,148.0,152.99,True
+2026-04-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,132.99,127.95,133.37,True
+2026-05-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,143.15,127.99,143.29,True
+2026-06-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,146.95,120.0,165.0,False
+2026-07-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,233.5,233.94,255.0,False
+2026-08-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,224.08,220.0,249.99,False
+2026-09-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,224.93,225.0,272.84,False
+2026-10-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,237.16,231.5,272.5,False
+2026-11-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,229.65,209.9,272.5,False
+2026-12-01,12,Wilds Unknown,678165,Wilds Unknown Booster Box,,,Normal,220.16,210.0,239.98,False
+2026-05-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,199.67,199.67,199.67,True
+2026-06-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,196.5,167.44,167.6,True
+2026-07-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,228.51,214.96,235.23,True
+2026-08-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,201.72,199.99,209.97,False
+2026-09-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,210.39,203.99,225.0,False
+2026-10-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,196.06,188.0,216.77,False
+2026-11-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,177.32,178.99,207.99,False
+2026-12-01,13,Attack of the Vine!,690384,Attack of the Vine! Booster Box,,,Normal,177.12,155.0,199.96,False
+2026-08-01,14,Hyperia City,706239,Hyperia City Booster Box,,,Normal,273.82,248.95,248.97,True
+2026-09-01,14,Hyperia City,706239,Hyperia City Booster Box,,,Normal,237.5,228.08,235.86,True
+2026-10-01,14,Hyperia City,706239,Hyperia City Booster Box,,,Normal,190.79,181.87,200.0,True
+2026-11-01,14,Hyperia City,706239,Hyperia City Booster Box,,,Normal,138.49,1.0,162.41,False
+2026-12-01,14,Hyperia City,706239,Hyperia City Booster Box,,,Normal,133.92,115.0,149.99,False
+2026-11-01,15,Into the Inkdark,723336,Into the Inkdark Booster Box,,,Normal,299.33,299.31,299.38,True
+2026-12-01,15,Into the Inkdark,723336,Into the Inkdark Booster Box,,,Normal,283.99,252.94,254.45,True

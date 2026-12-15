@@ -1,0 +1,299 @@
+data,set,colecao,productId,nome,numero,raridade,variante,market,low,mid,pre_venda
+2024-03-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,8.44,7.71,9.67,False
+2024-04-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,10.33,9.56,12.74,False
+2024-05-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,8.82,8.76,11.99,False
+2024-06-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,8.95,7.99,11.95,False
+2024-07-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,10.69,8.0,11.95,False
+2024-08-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,9.0,8.0,10.86,False
+2024-09-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,9.35,8.0,10.57,False
+2024-10-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,9.21,8.0,10.57,False
+2024-11-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,11.41,9.7,12.75,False
+2024-12-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,11.41,10.0,12.5,False
+2025-01-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,12.46,10.0,14.87,False
+2025-02-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.66,10.95,13.92,False
+2025-03-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,14.26,12.9,14.93,False
+2025-04-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.91,11.5,14.99,False
+2025-05-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.81,12.51,15.0,False
+2025-06-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.93,12.0,15.0,False
+2025-07-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.31,12.0,14.97,False
+2025-08-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.7,11.16,14.45,False
+2025-09-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,11.47,9.99,14.0,False
+2025-10-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,11.77,9.79,14.87,False
+2025-11-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,12.39,9.4,13.65,False
+2025-12-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,8.2,5.0,11.43,False
+2026-01-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,8.58,5.0,11.38,False
+2026-02-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,8.97,6.69,11.0,False
+2026-03-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,9.09,7.99,10.04,False
+2026-04-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,8.57,7.5,10.91,False
+2026-05-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,9.08,7.75,10.47,False
+2026-06-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,9.82,8.95,12.0,False
+2026-07-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.09,9.0,14.99,False
+2026-08-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,13.96,9.76,15.0,False
+2026-09-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,14.51,13.12,16.11,False
+2026-10-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,16.57,13.12,17.98,False
+2026-11-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,17.77,14.0,17.96,False
+2026-12-01,1,The First Chapter,482406,The First Chapter Booster Pack,,,Normal,17.08,14.0,17.0,False
+2024-03-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.97,4.94,6.89,False
+2024-04-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.55,5.0,6.49,False
+2024-05-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.75,5.54,6.99,False
+2024-06-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.09,5.25,6.99,False
+2024-07-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.21,5.56,7.6,False
+2024-08-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.64,5.39,6.99,False
+2024-09-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.56,4.95,6.5,False
+2024-10-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.91,5.0,6.5,False
+2024-11-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.02,5.0,6.59,False
+2024-12-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.06,5.0,6.92,False
+2025-01-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.72,5.5,6.99,False
+2025-02-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.16,6.04,7.0,False
+2025-03-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.89,6.5,8.89,False
+2025-04-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,7.5,6.5,8.19,False
+2025-05-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,7.75,6.5,7.58,False
+2025-06-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,7.23,5.75,7.45,False
+2025-07-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.08,5.85,7.45,False
+2025-08-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.04,4.5,7.47,False
+2025-09-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.12,4.5,7.0,False
+2025-10-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.12,5.5,7.0,False
+2025-11-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.12,3.0,6.33,False
+2025-12-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.76,3.5,6.59,False
+2026-01-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,4.39,4.0,6.59,False
+2026-02-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,4.67,4.69,6.79,False
+2026-03-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,4.75,4.62,6.5,False
+2026-04-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,4.78,4.76,6.25,False
+2026-05-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.02,4.88,6.79,False
+2026-06-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.1,4.95,6.28,False
+2026-07-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.15,4.99,6.5,False
+2026-08-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.53,4.99,7.0,False
+2026-09-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,5.88,3.99,6.95,False
+2026-10-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.06,4.99,6.89,False
+2026-11-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.21,4.99,6.9,False
+2026-12-01,2,Rise of the Floodborn,516297,Rise of the Floodborn Booster Pack,,,Normal,6.14,4.99,6.95,False
+2024-03-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,5.73,4.94,6.02,False
+2024-04-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,5.16,4.99,5.99,False
+2024-05-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.32,3.89,5.95,False
+2024-06-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.93,3.0,5.89,False
+2024-07-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.9,4.66,6.0,False
+2024-08-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.9,4.5,5.99,False
+2024-09-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.92,4.25,5.97,False
+2024-10-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.9,3.5,5.99,False
+2024-11-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.84,4.5,5.99,False
+2024-12-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.94,4.0,5.99,False
+2025-01-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.3,3.0,5.99,False
+2025-02-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.04,3.0,5.33,False
+2025-03-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.83,3.7,5.99,False
+2025-04-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.87,2.88,5.17,False
+2025-05-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.37,2.0,5.99,False
+2025-06-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.69,3.68,5.33,False
+2025-07-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.35,3.99,5.17,False
+2025-08-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.34,3.99,5.0,False
+2025-09-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.26,3.99,5.0,False
+2025-10-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.04,3.66,5.0,False
+2025-11-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.05,2.8,5.5,False
+2025-12-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.9,3.8,5.99,False
+2026-01-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.42,2.5,5.0,False
+2026-02-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.43,2.5,5.0,False
+2026-03-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.72,2.5,5.0,False
+2026-04-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,3.98,2.5,5.0,False
+2026-05-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.34,2.5,5.25,False
+2026-06-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.04,2.5,5.0,False
+2026-07-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.3,2.5,5.99,False
+2026-08-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.29,4.0,5.99,False
+2026-09-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,4.9,4.0,6.0,False
+2026-10-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,5.66,4.76,6.0,False
+2026-11-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,5.32,4.5,5.99,False
+2026-12-01,3,Into the Inklands,531523,Into the Inklands Booster Pack,,,Normal,5.03,3.99,6.0,False
+2024-05-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,9.27,8.77,8.97,True
+2024-06-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,6.31,4.99,6.0,False
+2024-07-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.85,4.49,5.99,False
+2024-08-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.83,3.96,5.99,False
+2024-09-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.34,4.0,5.99,False
+2024-10-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.12,3.5,5.32,False
+2024-11-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.12,3.73,5.99,False
+2024-12-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.7,3.99,6.0,False
+2025-01-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.58,3.0,5.99,False
+2025-02-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.69,3.52,5.99,False
+2025-03-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.72,3.54,5.99,False
+2025-04-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,3.64,2.8,5.99,False
+2025-05-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,3.63,3.52,5.99,False
+2025-06-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.25,4.0,5.24,False
+2025-07-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.47,4.0,5.0,False
+2025-08-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.42,3.74,5.0,False
+2025-09-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.56,3.88,5.0,False
+2025-10-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.42,3.53,5.0,False
+2025-11-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,3.46,2.7,5.0,False
+2025-12-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,3.43,2.99,5.16,False
+2026-01-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,3.78,3.5,5.99,False
+2026-02-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.42,3.2,5.99,False
+2026-03-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.57,3.3,5.49,False
+2026-04-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.66,3.5,4.99,False
+2026-05-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.61,3.5,5.49,False
+2026-06-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.48,4.0,5.5,False
+2026-07-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,4.82,4.0,5.99,False
+2026-08-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,5.29,4.42,6.39,False
+2026-09-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,6.13,4.42,6.54,False
+2026-10-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,7.52,4.5,8.23,False
+2026-11-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,8.12,4.5,8.89,False
+2026-12-01,4,Ursula's Return,543860,Ursula's Return Booster Pack,,,Normal,8.21,5.99,8.21,False
+2024-07-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,9.85,9.76,9.78,True
+2024-08-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,7.19,5.86,5.9,True
+2024-09-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.6,4.25,5.99,False
+2024-10-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.17,4.5,5.9,False
+2024-11-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.85,3.99,5.77,False
+2024-12-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.76,4.08,5.9,False
+2025-01-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.15,4.0,5.99,False
+2025-02-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.38,4.14,5.54,False
+2025-03-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.07,3.94,5.28,False
+2025-04-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.28,4.01,5.29,False
+2025-05-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.82,4.46,5.28,False
+2025-06-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.5,3.65,5.25,False
+2025-07-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.49,3.69,5.73,False
+2025-08-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.06,3.69,5.69,False
+2025-09-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.07,3.99,5.49,False
+2025-10-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.18,4.41,5.49,False
+2025-11-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.08,4.49,5.77,False
+2025-12-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.06,4.49,5.85,False
+2026-01-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.06,4.49,5.99,False
+2026-02-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,4.95,4.49,5.99,False
+2026-03-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.04,4.49,5.75,False
+2026-04-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.4,4.49,5.99,False
+2026-05-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.55,3.5,5.99,False
+2026-06-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.24,4.49,5.99,False
+2026-07-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.12,4.49,6.46,False
+2026-08-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,5.44,4.49,7.4,False
+2026-09-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,6.19,5.0,8.39,False
+2026-10-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,6.74,5.12,8.5,False
+2026-11-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,7.62,5.12,8.03,False
+2026-12-01,5,Shimmering Skies,555142,Shimmering Skies Booster Pack,,,Normal,7.99,5.12,7.99,False
+2024-10-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.98,4.97,5.45,True
+2024-11-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.01,4.98,5.0,True
+2024-12-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.88,4.79,5.99,False
+2025-01-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.47,3.99,5.5,False
+2025-02-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.22,3.94,5.72,False
+2025-03-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.04,3.49,5.25,False
+2025-04-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.17,3.97,5.24,False
+2025-05-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.25,3.99,5.03,False
+2025-06-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.28,3.21,4.99,False
+2025-07-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.06,3.11,5.0,False
+2025-08-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.0,3.0,5.0,False
+2025-09-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,3.88,3.49,4.99,False
+2025-10-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.07,3.0,5.0,False
+2025-11-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,3.95,3.6,5.01,False
+2025-12-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.42,3.6,5.01,False
+2026-01-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.45,4.1,5.01,False
+2026-02-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.74,4.0,5.99,False
+2026-03-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.13,4.0,5.99,False
+2026-04-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.49,4.0,5.99,False
+2026-05-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.73,4.1,5.99,False
+2026-06-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.29,3.0,5.22,False
+2026-07-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.9,4.0,5.99,False
+2026-08-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.06,4.0,5.99,False
+2026-09-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.22,4.1,6.0,False
+2026-10-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.64,4.1,6.0,False
+2026-11-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,4.72,4.1,6.0,False
+2026-12-01,6,Azurite Sea,578095,Azurite Sea Booster Pack,,,Normal,5.72,3.99,6.0,False
+2025-02-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,,9.94,9.96,True
+2025-03-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,6.09,5.85,6.11,True
+2025-04-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.62,4.64,6.0,False
+2025-05-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.85,4.75,6.0,False
+2025-06-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.95,4.5,5.95,False
+2025-07-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.19,4.5,5.92,False
+2025-08-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.89,4.09,5.5,False
+2025-09-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.76,4.09,5.56,False
+2025-10-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.53,4.08,5.56,False
+2025-11-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.49,3.7,5.99,False
+2025-12-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.41,4.0,5.75,False
+2026-01-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.44,3.0,5.75,False
+2026-02-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.36,4.36,5.99,False
+2026-03-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.91,4.41,5.49,False
+2026-04-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.22,4.41,5.49,False
+2026-05-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.14,4.41,5.49,False
+2026-06-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,4.98,3.78,5.47,False
+2026-07-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.09,4.5,5.99,False
+2026-08-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.24,5.13,6.0,False
+2026-09-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,5.8,5.13,6.99,False
+2026-10-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,6.72,5.13,6.97,False
+2026-11-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,6.79,5.2,7.28,False
+2026-12-01,7,Archazia's Island,607760,Archazia's Island Booster Pack,,,Normal,6.8,5.2,6.85,False
+2025-04-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,3.5,6.49,6.49,True
+2025-05-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,6.06,6.49,6.49,True
+2025-06-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,6.43,4.99,6.42,False
+2025-07-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.95,1.25,6.07,False
+2025-08-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,5.06,4.96,5.99,False
+2025-09-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,5.33,2.0,5.99,False
+2025-10-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.61,2.0,5.96,False
+2025-11-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.24,2.0,5.96,False
+2025-12-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.15,4.16,5.99,False
+2026-01-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.75,4.25,6.35,False
+2026-02-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.93,4.21,6.37,False
+2026-03-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,5.35,4.59,5.99,False
+2026-04-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.78,4.64,6.3,False
+2026-05-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.91,4.68,5.99,False
+2026-06-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,4.97,4.0,5.99,False
+2026-07-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,5.39,4.99,7.79,False
+2026-08-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,6.25,5.0,8.07,False
+2026-09-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,7.56,4.99,8.35,False
+2026-10-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,8.03,5.0,8.42,False
+2026-11-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,8.02,5.0,8.39,False
+2026-12-01,8,Reign of Jafar,623063,Reign of Jafar Booster Pack,,,Normal,8.12,7.0,8.39,False
+2025-09-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,7.95,7.95,9.95,False
+2025-10-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,6.63,4.99,6.54,False
+2025-11-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,6.08,6.29,6.59,False
+2025-12-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,6.36,5.99,6.54,False
+2026-01-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,6.51,5.99,6.51,False
+2026-02-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,6.37,6.08,6.95,False
+2026-03-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,7.56,5.8,10.0,False
+2026-04-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,9.8,7.96,10.48,False
+2026-05-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,13.74,11.99,14.0,False
+2026-06-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,15.79,17.99,23.0,False
+2026-07-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,24.86,29.99,39.99,False
+2026-08-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,29.75,22.0,31.0,False
+2026-09-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,29.59,28.0,32.49,False
+2026-10-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,30.06,26.0,32.97,False
+2026-11-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,29.96,29.53,32.0,False
+2026-12-01,9,Fabled,649927,Fabled Booster Pack,,,Normal,29.48,28.0,31.5,False
+2025-10-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,,9.99,9.99,True
+2025-11-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,9.95,8.49,8.5,True
+2025-12-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,4.88,4.46,5.75,False
+2026-01-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,4.91,4.6,5.99,False
+2026-02-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,5.52,5.0,5.99,False
+2026-03-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,5.51,4.24,5.51,False
+2026-04-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,5.27,5.0,6.89,False
+2026-05-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,6.09,5.0,7.0,False
+2026-06-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,6.25,5.19,6.31,False
+2026-07-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,7.46,6.0,7.95,False
+2026-08-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,9.27,6.0,11.47,False
+2026-09-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,9.27,6.0,11.43,False
+2026-10-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,10.47,8.0,11.74,False
+2026-11-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,11.3,11.44,11.99,False
+2026-12-01,10,Whispers in the Well,652701,Whispers in the Well Booster Pack,,,Normal,11.44,9.99,11.46,False
+2026-01-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,,9.99,9.99,True
+2026-02-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,10.66,10.0,12.0,True
+2026-03-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,6.09,4.99,6.5,False
+2026-04-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,5.04,4.32,5.99,False
+2026-05-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,5.4,4.05,6.09,False
+2026-06-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,4.94,4.44,5.84,False
+2026-07-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,8.44,5.04,9.22,False
+2026-08-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,9.31,5.04,9.0,False
+2026-09-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,9.16,5.04,9.62,False
+2026-10-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,9.81,8.39,9.96,False
+2026-11-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,10.72,8.39,10.72,False
+2026-12-01,11,Winterspell,664821,Winterspell Booster Pack,,,Normal,10.66,8.39,10.7,False
+2026-04-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,9.97,19.99,19.99,True
+2026-05-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,10.27,9.75,9.85,True
+2026-06-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,5.06,4.5,6.46,False
+2026-07-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,9.85,9.25,9.97,False
+2026-08-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,10.02,8.98,9.98,False
+2026-09-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,10.06,8.25,9.99,False
+2026-10-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,9.43,7.03,9.99,False
+2026-11-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,8.92,6.5,9.66,False
+2026-12-01,12,Wilds Unknown,678167,Wilds Unknown Booster Pack,,,Normal,8.94,6.5,9.55,False
+2026-06-01,13,Attack of the Vine!,690386,Attack of the Vine! Booster Pack,,,Normal,7.99,7.99,7.99,True
+2026-07-01,13,Attack of the Vine!,690386,Attack of the Vine! Booster Pack,,,Normal,8.44,10.0,10.0,True
+2026-08-01,13,Attack of the Vine!,690386,Attack of the Vine! Booster Pack,,,Normal,9.01,7.99,9.2,False
+2026-09-01,13,Attack of the Vine!,690386,Attack of the Vine! Booster Pack,,,Normal,9.39,8.88,10.0,False
+2026-10-01,13,Attack of the Vine!,690386,Attack of the Vine! Booster Pack,,,Normal,9.48,9.14,10.0,False
+2026-11-01,13,Attack of the Vine!,690386,Attack of the Vine! Booster Pack,,,Normal,8.88,7.5,9.84,False
+2026-12-01,13,Attack of the Vine!,690386,Attack of the Vine! Booster Pack,,,Normal,8.23,7.5,9.48,False
+2026-09-01,14,Hyperia City,706241,Hyperia City Booster Pack,,,Normal,19.99,19.99,19.99,True
+2026-10-01,14,Hyperia City,706241,Hyperia City Booster Pack,,,Normal,15.41,14.95,17.48,True
+2026-11-01,14,Hyperia City,706241,Hyperia City Booster Pack,,,Normal,7.61,6.99,8.33,False
+2026-12-01,14,Hyperia City,706241,Hyperia City Booster Pack,,,Normal,6.42,5.8,6.76,False

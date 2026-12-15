@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lorcana: estudo de preços</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#191919);--plane:light-dark(#f9f9f9,#0b0b0b);--ink:light-dark(#191919,#efefef);--ink2:light-dark(#666666,#9c9c9c);--ring:light-dark(rgba(11,11,11,.1),rgba(255,255,255,.1));--s1:light-dark(#257de0,#338ced)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--plane);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+.wrap{max-width:900px;margin:0 auto;padding:56px max(4vw,16px)}
+h1{font-size:clamp(28px,4vw,40px);line-height:1.1;margin:0 0 8px;letter-spacing:-.01em}
+p{color:var(--ink2);margin:0 0 28px;max-width:60ch}
+.go{display:grid;gap:12px}
+.go a{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:16px;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--ring);border-radius:12px;padding:18px 22px}
+.go a:hover{border-color:var(--s1)}
+.go b{display:block;font-size:19px}
+.go span{color:var(--ink2);font-size:14px}
+.go i{font-style:normal;font-size:22px;color:var(--s1)}
+</style>
+</head>
+<body>
+<div class="wrap">
+ <h1>Lorcana: estudo de preços</h1>
+ <p>Preços de mercado do TCGplayer (EUA), de mar/2024 a dez/2026. Tudo roda a partir desta pasta, sem publicar nada.</p>
+ <nav class="go">
+  <a href="mapa-dados.html"><div><b>Booster boxes</b><span>De onde vêm os dados, preço de cada box, raridades e o mapa de calor.</span></div><i>→</i></a>
+  <a href="analise.html"><div><b>Análise por set</b><span>Raridade, rotação do Core, reimpressões e o gráfico de cada set com medição de ganho.</span></div><i>→</i></a>
+  <a href="cartas.html"><div><b>Cartas</b><span>Preço das cartas avulsas com filtro por set, raridade, versão e nome.</span></div><i>→</i></a>
+ </nav>
+</div>
+</body>
+</html>
